@@ -33,4 +33,6 @@ expression.
         | File Size (largest we have seen)     | 1GB       | 1TB       | 5TB+   |
         | Genes   | Some Genes      |All Genes     | Some Genes     |
         | How it works   | Probes that measure genes are created by humans. Probes light up when complementary RNA found       |Fragment the RNA and sequence these as reads. Map the reads to some genome.       | Same as bulk RNASeq, but very lowly expressing genes can’t pool together so may not be detected.      |
-        | Paragraph   | Text        |Text        | And more      |
+        | Data pre-processing difficulty   | Easy       |Average (mature)     | Bigger, more complex and immature      |
+        |Data analysis difficulty   | Easy      |Average (mature)    | Very involved + immature      |
+        | Row id (data file)   | Probe (map to gene)    |Gene       | Gene      |
