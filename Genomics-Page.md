@@ -12,5 +12,7 @@ on that mRNA.
     * so, we can measure the amount of mRNA in a cell as a surrogate measure of gene
 expression.
 
+Explanation on Gene Expressions (starting 10:36 to end)
+https://www.youtube.com/watch?v=BoUS65mxnIE
 
 ***
