@@ -81,8 +81,10 @@ expression.
 * Genomics: The study of organisms’ whole genomes.
 
 * Transcriptomics: The study of all RNA molecules in a cell.
+    * Example of spatial single cell transcriptomics: https://vizgen.com/technology/ and https://www.10xgenomics.com/products/spatial-gene-expression
 
-* Proteomics: The study of proteotomes - the entire set of proteins in a given cell, tissue or biological sample, at a precise developmental or cellular phase. In other words,tThe study of the structure and function of proteins, including the way they work and interact with each other inside cells.
+* Proteomics: The study of the structure and function of proteins, including the way they work and interact with each other inside cells.
+    * Example of spatial proteomics: https://www.kennedy.ox.ac.uk/platforms-and-technologies/digital-pathology/multiplexed-ion-beam-imaging-mibiscope and https://www.10xgenomics.com/platforms/xenium
 
 * Spatial Multiomics
    * Spatial Multiomics is the study of whole transcriptome of RNA expression and protein abundance with spatial context to decode functional biology. Integrating different scales of analysis from spatial omics and single‐cell omics improves our understanding of tissue and cellular microenvironments.
