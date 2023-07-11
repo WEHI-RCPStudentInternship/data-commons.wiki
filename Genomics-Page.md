@@ -47,6 +47,7 @@ expression.
 
 * **Normalisation**
     * Data normalisation changes values of a dataset or across multiple datasets in order to make fair comparisons.
+    * Why do we normalise? Each sample will have a different number of reads assigned to it due to the fact that one sample may have lower quality reads or another sample may have a slightly higher concentration on the flow cell.  More details on the youtube video link attached in the next section.
 
 
 ***
@@ -66,5 +67,8 @@ expression.
         |Data analysis difficulty   | Easy      |Average (mature)    | Very involved + immature      |
         | Row id (data file)   | Probe (map to gene)    |Gene       | Gene      |
 
-    * Video that gives an intro to RNA-seq: https://www.youtube.com/watch?v=tlf6wYJrwKY
+    * Video that gives an intro to RNA-seq (worth having a quick view): https://www.youtube.com/watch?v=tlf6wYJrwKY
+    * Raw data example is in minute 6:55
+    * Normalisation in minute 11:35
+    * Data analysis in minute 13:25
     * RNA-seq can tell us which genes are turned on in a cell, what their level of transcription is, and at what times they are activated or shut off. This allows scientists to understand the biology of a cell more deeply and assess changes that may indicate disease. 
