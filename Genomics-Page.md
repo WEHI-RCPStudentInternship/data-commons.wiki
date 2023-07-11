@@ -74,6 +74,8 @@ expression.
         * This video helped me understood the definitions above and consolidated my understanding :)
     * RNA-seq can tell us which genes are turned on in a cell, what their level of transcription is, and at what times they are activated or shut off. This allows scientists to understand the biology of a cell more deeply and assess changes that may indicate disease. 
 
+* Data Workflow with RNA-seq
+    * Data workflow is the process of managing data in a structured manner. It involves collecting, organizing, and processing data so that it can be used for various purposes.
 
 ***
 
