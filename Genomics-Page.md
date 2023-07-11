@@ -1,6 +1,6 @@
 This page contains basic high-level information about the more biological side of things :)
 
-### Definitions ###
+### Definitions of Gene Expressions  🧬 
 * **DNA**
     * The genetic information inside the body's cells that helps make people who they are.
     * Contains the original codes for making the proteins that living things need
@@ -20,3 +20,17 @@ expression.
    * This image is hopefully a good summary of the video.
 
 
+***
+
+### Measuring mRNA 🔬 
+* Machines
+    * Common machines to measure mRNAs in sample are Microarray, RNASeq and scRNASeq (single-cell RNASeq). Microarrays were often used in the past; however, RNASeq machines have now superseded them. scRNASeq machines can work on a single cell as its sample, rather than a collection of cells.
+
+
+    * Differences between the machines: 
+        | Details      | MicroArray | Bulk RNASeq     | Single-cell RNASeq     | 
+        | :---        |    :----:   |    :----:   |         :---: |
+        | File Size (largest we have seen)     | 1GB       | 1TB       | 5TB+   |
+        | Genes   | Some Genes      |All Genes     | Some Genes     |
+        | How it works   | Probes that measure genes are created by humans. Probes light up when complementary RNA found       |Fragment the RNA and sequence these as reads. Map the reads to some genome.       | Same as bulk RNASeq, but very lowly expressing genes can’t pool together so may not be detected.      |
+        | Paragraph   | Text        |Text        | And more      |
