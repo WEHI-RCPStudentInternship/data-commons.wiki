@@ -78,11 +78,17 @@ expression.
 ***
 
 ### The Omics  🧫 🧪 
-* Genomics
+* Genomics: The study of organisms’ whole genomes.
+
+* Transcriptomics: The study of all RNA molecules in a cell.
+
+* Proteomics: The study of proteotomes - the entire set of proteins in a given cell, tissue or biological sample, at a precise developmental or cellular phase. In other words,tThe study of the structure and function of proteins, including the way they work and interact with each other inside cells.
 
 * Spatial Multiomics
    * Spatial Multiomics is the study of whole transcriptome of RNA expression and protein abundance with spatial context to decode functional biology. Integrating different scales of analysis from spatial omics and single‐cell omics improves our understanding of tissue and cellular microenvironments.
    * It is critical to recognize that (multi)omics data, that is, omics data generated within isolated and not yet integrated contexts, need to be analysed and interpreted as a whole through effective and integrative pipeline. 
    * By combining genomic, transcriptomic, and proteomic datasets with spatial context we gain a greater understanding of complex populations, and processes can be obtained which drive improved clinical diagnostics and therapies.
 
-Source: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6018996/, https://nanostring.com/research-focus/spatial-multiomics/
+Sources:  <br>
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6018996/ (read this for detailed info about each omic) <br>
+https://nanostring.com/research-focus/spatial-multiomics/ (brief description of spatial multiomics)
