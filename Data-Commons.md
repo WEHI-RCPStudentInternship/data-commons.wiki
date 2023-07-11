@@ -1,1 +1,45 @@
-This page shows data commons related information
+# Data Commons
+
+***
+
+## What is Data Commons?
+Data Commons is a **software platform** along with a **governance framework** that together allows a community to manage, analyze and share its data
+
+### Motivations: Why do we need this?
+* Use aggregated data to speed up solutions for a particular problem _ex_ get enough data to use ML
+* Standardised Data Format [[2]]
+
+### Data Commons Compositions
+
+* ARDC version - Australian Research Data Commons
+> It is composed of 4 elements: People & Policy, Platform & Software, Data & Services, and Storage & Compute
+<img width="745" alt="image" src="https://github.com/WEHI-ResearchComputing/data-commons/assets/44901743/329689cc-5d46-404e-a87d-99b66a065f7b">
+
+* Alternate Version
+> In this version, it is composed of:
+> - Data Governance and Data Management Framework to handle data
+> - Framework to handle identifying datasets
+> - Framework to handle analyzing and visualizing datasets
+> - Framework to share and collaborate results
+<img width="474" alt="Screenshot 2566-07-11 at 13 57 47" src="https://github.com/WEHI-ResearchComputing/data-commons/assets/44901743/d69f2d44-872f-4764-ad23-48d035fd2b07">
+
+## Examples **<< Add More >>**
+From the Alternate version, we will be using this to test the existing systems to see if it complies with its composition.
+1. UK Biobank
+2. NCI Genomics Data Common
+3. Haemosphere
+4. cBioPortal
+5. Stemformatics
+
+## WEHI Goal for Data Commons
+1. Aim to make it easier to streamline and setup data commons for a particular community
+2. Aim to create an on-demand data commons infrastructure
+3. Aim to create and configure extensively to suit each community's needs
+
+## Conclusion
+This page provides a concise overview of what Data Commons entails, including how WEHI aims to shape its data commons infrastructure.
+
+
+## Reference
+* [1]: WEHI slides RDM#0245 Data Common for WEHI
+* [2]: https://medium.com/@damoncivin/datacommons-a-knowledge-graph-for-everyone-290c5f0d0b9b
