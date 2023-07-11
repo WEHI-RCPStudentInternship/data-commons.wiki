@@ -68,7 +68,8 @@ expression.
         | Row id (data file)   | Probe (map to gene)    |Gene       | Gene      |
 
     * Video that gives an intro to RNA-seq (worth having a quick view): https://www.youtube.com/watch?v=tlf6wYJrwKY
-    * Raw data example is in minute 6:55
-    * Normalisation in minute 11:35
-    * Data analysis in minute 13:25
+        * Raw data example is in minute 6:55
+        * Normalisation in minute 11:35
+        * Data analysis in minute 13:25
+        * This video helped me understood the definitions above and consolidated my understanding :)
     * RNA-seq can tell us which genes are turned on in a cell, what their level of transcription is, and at what times they are activated or shut off. This allows scientists to understand the biology of a cell more deeply and assess changes that may indicate disease. 
