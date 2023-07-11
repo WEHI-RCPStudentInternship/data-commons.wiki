@@ -66,4 +66,5 @@ expression.
         |Data analysis difficulty   | Easy      |Average (mature)    | Very involved + immature      |
         | Row id (data file)   | Probe (map to gene)    |Gene       | Gene      |
 
-    * Interesting article if you want to know more about RNASeq: https://www.technologynetworks.com/genomics/articles/rna-seq-basics-applications-and-protocol-299461#:~:text=RNA%2Dseq%20(RNA%2Dsequencing,off%20and%20to%20what%20extent. TLDR: RNA-seq can tell us which genes are turned on in a cell, what their level of transcription is, and at what times they are activated or shut off. This allows scientists to understand the biology of a cell more deeply and assess changes that may indicate disease. RNAseq has its own advantages and disadvantages.
+    * Video that gives an intro to RNA-seq: https://www.youtube.com/watch?v=tlf6wYJrwKY
+    * RNA-seq can tell us which genes are turned on in a cell, what their level of transcription is, and at what times they are activated or shut off. This allows scientists to understand the biology of a cell more deeply and assess changes that may indicate disease. 
