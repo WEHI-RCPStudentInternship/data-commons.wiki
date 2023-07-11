@@ -73,3 +73,16 @@ expression.
         * Data analysis in minute 13:25
         * This video helped me understood the definitions above and consolidated my understanding :)
     * RNA-seq can tell us which genes are turned on in a cell, what their level of transcription is, and at what times they are activated or shut off. This allows scientists to understand the biology of a cell more deeply and assess changes that may indicate disease. 
+
+
+***
+
+### The Omics  🧫 🧪 
+* Genomics
+
+* Spatial Multiomics
+   * Spatial Multiomics is the study of whole transcriptome of RNA expression and protein abundance with spatial context to decode functional biology. Integrating different scales of analysis from spatial omics and single‐cell omics improves our understanding of tissue and cellular microenvironments.
+   * It is critical to recognize that (multi)omics data, that is, omics data generated within isolated and not yet integrated contexts, need to be analysed and interpreted as a whole through effective and integrative pipeline. 
+   * By combining genomic, transcriptomic, and proteomic datasets with spatial context we gain a greater understanding of complex populations, and processes can be obtained which drive improved clinical diagnostics and therapies.
+
+Source: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6018996/, https://nanostring.com/research-focus/spatial-multiomics/
