@@ -2,6 +2,7 @@
 * [ Introduction ](https://github.com/WEHI-ResearchComputing/data-commons/wiki)
 ### Data Commons
 * [ Definitions ](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Data-Commons)
+* [ Data Warehouse, Data Lake, Data Lakehouse ](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Data-Warehouse,-Data-Lake,-Data-Lakehouse)
 * [ Example ](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Data-Example)
 ### Gene Expression Intro
 * [ Gene Expression Intro ](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Genomics-Page)
