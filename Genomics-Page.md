@@ -19,6 +19,30 @@ expression.
 
    * This image is hopefully a good summary of the video.
 
+* **Dataset**
+    * For genomics data analysis purposes, a dataset is the single output from a machine (more about machines below) used to make the measurement (eg. gene expression).
+    * So you could end up with multiple datasets from same starting samples if they were split up and run separately on the machine.
+</br>
+        <img width="450" alt="Screen Shot 2023-07-11 at 3 07 35 pm" src="https://github.com/WEHI-ResearchComputing/data-commons/assets/127648504/af9203ae-6c05-4a75-b5ec-021da6a96884">
+
+
+* **PCA**
+    * Principal Component Analysis reduces dimensionality of large datasets.
+    * Captures maximum amount of variability.
+    * Usually if two points are close together on a PCA plot, it means they are close in terms of data.
+</br>
+        <img width="450" alt="Screen Shot 2023-07-11 at 3 08 36 pm" src="https://github.com/WEHI-ResearchComputing/data-commons/assets/127648504/a2dc7ad1-d45c-4349-b58a-496a916560e8">
+
+
+* **Problems with merging datasets**
+   * PCA of the samples when two datasets are concatenated (no correction) shows clear separation based on dataset and not on cell type.
+</br>
+        <img width="450" alt="Screen Shot 2023-07-11 at 3 09 12 pm" src="https://github.com/WEHI-ResearchComputing/data-commons/assets/127648504/003b116d-247b-4a98-a08d-128188e1db6b">
+
+
+* **Normalisation**
+    * Data normalisation changes values of a dataset or across multiple datasets in order to make fair comparisons.
+
 
 ***
 
