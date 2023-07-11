@@ -23,13 +23,18 @@ Data Commons is a **software platform** along with a **governance framework** th
 > - Framework to share and collaborate results
 <img width="474" alt="Screenshot 2566-07-11 at 13 57 47" src="https://github.com/WEHI-ResearchComputing/data-commons/assets/44901743/d69f2d44-872f-4764-ad23-48d035fd2b07">
 
-## Examples **<< Add More >>**
+## Examples
 From the Alternate version, we will be using this to test the existing systems to see if it complies with its composition.
-1. UK Biobank
-2. NCI Genomics Data Common
-3. Haemosphere
-4. cBioPortal
-5. Stemformatics
+
+| Bioinformatics Data Commons 	| Data Governance and Data Management 	| Identifying Datasets 	| Analyzing and Visualizing data 	| Share and Collaborate Results 	|
+|:---------------------------:	|:-----------------------------------:	|:--------------------:	|:------------------------------:	|:-----------------------------:	|
+|          UK Biobank         	|                  ✅                  	|           ✅          	|                ✅               	|               ✅               	|
+|   NCI Genomics Data Common  	|                  ✅                  	|           ✅          	|                ✅               	|               ✅               	|
+|         Haemosphere         	|                                     	|           ✅          	|                ✅               	|               ✅               	|
+|          cBioPortal         	|                                     	|           ✅          	|                ✅               	|               ✅               	|
+|        Stemformatics        	|                                     	|           ✅          	|                ✅               	|               ✅               	|
+
+The table highlights that the majority of them have achieved the framework structure; however, it is evident that not all of them adequately address data governance and management aspects.
 
 
 ## WEHI Goal for Data Commons
