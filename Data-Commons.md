@@ -1,7 +1,3 @@
-# Data Commons
-
-***
-
 ## What is Data Commons?
 Data Commons is a **software platform** along with a **governance framework** that together allows a community to manage, analyze and share its data
 
