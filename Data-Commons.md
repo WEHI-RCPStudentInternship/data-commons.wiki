@@ -4,6 +4,11 @@ Data Commons is a **software platform** along with a **governance framework** th
 ### Motivations: Why do we need this?
 * Use aggregated data to speed up solutions for a particular problem _ex_ get enough data to use ML
 * Standardised Data Format [[2]]
+* The need to share data among communities; however, data governance needs to be concerned as well
+> With proper management, difference access to data is useful 
+* Cloud Computing: the technology allows us to manage large data with many supporting features [[3]]
+* Speed things up: each community doesn't need to curate data allowing them to make results faster [[3]]
+* Bring Communities together: Data commons reduce costs for each community to maintain their data [[3]]
 
 ### Data Commons Compositions
 
@@ -39,3 +44,4 @@ This page provides a concise overview of what Data Commons entails, including ho
 ## Reference
 * [1]: WEHI slides RDM#0245 Data Common for WEHI
 * [2]: https://medium.com/@damoncivin/datacommons-a-knowledge-graph-for-everyone-290c5f0d0b9b
+* [3]: https://www.nature.com/articles/s41597-023-02029-x
