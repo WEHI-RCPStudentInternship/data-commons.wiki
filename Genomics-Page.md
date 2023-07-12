@@ -82,6 +82,9 @@ expression.
     * RNASeq pre-processing
     * Differential expression for RNASeq
     * Annotation and Visualization for RNASeq result
+
+* Example of data produced by the analysis:
+   * Count Data: https://figshare.com/s/1d788fd384d33e913a2a?file=5057929 and https://figshare.com/s/1d788fd384d33e913a2a?file=6005547
     
     
     
