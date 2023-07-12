@@ -33,6 +33,12 @@ It has a **separate storage and processing layer** compared to a legacy data war
 * its query performance isn’t efficient + requires additional tools to run SQL queries
 * If a data lake isn’t organized well, it can lead to a data stagnation problem
 
+## Data Warehouse vs Data Lake
+![image](https://github.com/WEHI-ResearchComputing/data-commons/assets/44901743/42e91639-05cf-40ed-85dc-eaac080c2dc3)
+
+
+***
+
 ## Data Lakehouse (Data Warehouse + Data Lake)
 It is a relatively new architecture and it is combining the best of both worlds — data warehouses and data lakes.
 
@@ -48,3 +54,4 @@ Data Lakehouse and Data Commons seem to be similar to each other, but looking at
 
 ## Reference
 * https://medium.com/big-data-processing/data-warehouse-vs-data-lake-vs-data-lakehouse-bde5676282e4
+* https://www.qubole.com/data-lakes-vs-data-warehouses-the-co-existence-argument
