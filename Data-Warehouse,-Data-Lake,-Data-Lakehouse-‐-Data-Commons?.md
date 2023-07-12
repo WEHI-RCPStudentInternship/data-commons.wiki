@@ -7,20 +7,44 @@ Understanding the differences between data warehouse, data lake, data lakehouse,
 This picture shows an overview of each term on this page. 
 
 ## Data Warehouse
-It is a central repository of business data stored in a structured format to help organizations gain insights. It is optimized for processing and storage (fast query). The data is aggregated from different sources (many databases = data warehouse).
+It is a central repository of business **data stored in a structured format** to help organizations gain insights. It is optimized for processing and storage (fast query). The data is aggregated from different sources (many databases = data warehouse).
 
 ### Remarks
-* Schema is set first
+* Schema is set
 * Data is formatted before loading in the warehouse, so the data cannot be too complex
 * It is designed for business analysts or less tech-savvy users
 * Use cases: batch reports, BI dashboards, and visualizations
 
+### Downside
+* It cannot handle raw or unstructured data
+* It is expensive to maintain a warehouse with an ever-growing amount of data. 
+* it is not the best solution for complex data processing ex MLs
 
 ## Data Lake
+It has a **separate storage and processing layer** compared to a legacy data warehouse, where a single tool is responsible for both storage and processing
 
-## Data Lakehouse
+### Remarks
+* The schema of the data is not known as it is a schema-on-read
+* It can store structured, semi-structured, and raw data. 
+* It is suitable for a data scientist who can process the raw data
+
+### Downside
+* it has poor data quality
+* its query performance isn’t efficient + requires additional tools to run SQL queries
+* If a data lake isn’t organized well, it can lead to a data stagnation problem
+
+## Data Lakehouse (Data Warehouse + Data Lake)
+It is a relatively new architecture and it is combining the best of both worlds — data warehouses and data lakes.
+
+### Remarks
+* It can store structured, semi-structured, and raw data.
+* It has data management features such as ACID transactions (warehouse) and low-cost storage (lake).
+* It has performance optimizations such as indexing, and data compactions help to achieve faster query results (warehouse). 
+* It also supports streaming data so it can update the reporting dashboards in real-time.
+* It improved data reliability by _reducing the ETL data transfers_ but _offering raw data storage_
 
 ## Data Commons
+Data Lakehouse and Data Commons seem to be similar to each other, but looking at the definitions data lakehouse seems to focus on a single organization. However, data commons support collaboration between organizations.
 
 ## Reference
 * https://medium.com/big-data-processing/data-warehouse-vs-data-lake-vs-data-lakehouse-bde5676282e4
