@@ -8,6 +8,7 @@ This picture shows an overview of each term on this page.
 
 ## Data Warehouse
 It is a central repository of business **data stored in a structured format** to help organizations gain insights. It is optimized for processing and storage (fast query). The data is aggregated from different sources (many databases = data warehouse).
+> Use this when you have structured data and require good performance in querying
 
 ### Remarks
 * Schema is set
@@ -29,6 +30,7 @@ It is a central repository of business **data stored in a structured format** to
 
 ## Data Lake
 It has a **separate storage and processing layer** compared to a legacy data warehouse, where a single tool is responsible for both storage and processing
+> Use this when you have a wide variety of raw and unprocessed data
 
 ### Remarks
 * The schema of the data is not known as it is a schema-on-read
