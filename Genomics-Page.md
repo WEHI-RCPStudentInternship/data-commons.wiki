@@ -1,6 +1,6 @@
 This page contains basic high-level information about the more biological side of things :)
 
-### Definitions of Gene Expressions  🧬 
+## Definitions of Gene Expressions  🧬 
 * **DNA**
     * The genetic information inside the body's cells that helps make people who they are.
     * Contains the original codes for making the proteins that living things need
@@ -52,7 +52,7 @@ expression.
 
 ***
 
-### Measuring mRNA 🔬 
+## Measuring mRNA 🔬 
 * Machines
     * Common machines to measure mRNAs in sample are Microarray, RNASeq and scRNASeq (single-cell RNASeq). Microarrays were often used in the past; however, RNASeq machines have now superseded them. scRNASeq machines can work on a single cell as its sample, rather than a collection of cells.
 
@@ -88,7 +88,7 @@ expression.
 
 ***
 
-### The Omics  🧫 🧪 
+## The Omics  🧫 🧪 
 * Genomics: The study of organisms’ whole genomes.
 
 * Transcriptomics: The study of all RNA molecules in a cell.
