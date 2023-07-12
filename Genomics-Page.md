@@ -84,13 +84,13 @@ expression.
     * Annotation and Visualization for RNASeq result
 
 * Example of datas surrounding RNASeq:
+   * Count Data: https://figshare.com/s/1d788fd384d33e913a2a?file=5057929 and https://figshare.com/s/1d788fd384d33e913a2a?file=6005547
    * Raw Data: FASTQ format (text file that contains the sequence data)
 </br>
 <p align="left">
    <img width=460" alt="Screen Shot 2023-07-13 at 8 01 22 am" src="https://github.com/WEHI-ResearchComputing/data-commons/assets/127648504/f3c0b322-cc9c-41b8-a05e-4853120d5166">
 </p>
 
-   * Count Data: https://figshare.com/s/1d788fd384d33e913a2a?file=5057929 and https://figshare.com/s/1d788fd384d33e913a2a?file=6005547
     
     
     
