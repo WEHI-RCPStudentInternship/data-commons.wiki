@@ -20,6 +20,9 @@ It is a central repository of business **data stored in a structured format** to
 * It is expensive to maintain a warehouse with an ever-growing amount of data. 
 * it is not the best solution for complex data processing ex MLs
 
+### Example
+[Google Big Query](https://cloud.google.com/bigquery), [Amazon Redshift](https://aws.amazon.com/redshift/), [Azure SQL Data warehouse](https://azure.microsoft.com/en-gb/services/synapse-analytics/?ef_id=CjwKCAiAzrWOBhBjEiwAq85QZxvBXYskUZOcvJk7hdCbCaZKbmvSyQEEytHGgJNYpt-LTwKDonxm9RoCtFYQAvD_BwE%3AG%3As&OCID=AID2200261_SEM_CjwKCAiAzrWOBhBjEiwAq85QZxvBXYskUZOcvJk7hdCbCaZKbmvSyQEEytHGgJNYpt-LTwKDonxm9RoCtFYQAvD_BwE%3AG%3As&gclid=CjwKCAiAzrWOBhBjEiwAq85QZxvBXYskUZOcvJk7hdCbCaZKbmvSyQEEytHGgJNYpt-LTwKDonxm9RoCtFYQAvD_BwE), and [Snowflake](https://www.snowflake.com/).
+
 ## Data Lake
 It has a **separate storage and processing layer** compared to a legacy data warehouse, where a single tool is responsible for both storage and processing
 
@@ -33,9 +36,11 @@ It has a **separate storage and processing layer** compared to a legacy data war
 * its query performance isn’t efficient + requires additional tools to run SQL queries
 * If a data lake isn’t organized well, it can lead to a data stagnation problem
 
+### Example
+A data lake stores data on an object store such as [Amazon S3](https://aws.amazon.com/s3/), [Google Cloud Storage](https://cloud.google.com/storage/), or [Azure Data Lake Storage](https://docs.microsoft.com/en-us/azure/storage/blobs/data-lake-storage-introduction). It is generally processed with tools such as Spark or Athena. [Azure Data lake](https://azure.microsoft.com/en-us/solutions/data-lake/) is such an offering from Microsoft.
+
 ## Data Warehouse vs Data Lake
 ![image](https://github.com/WEHI-ResearchComputing/data-commons/assets/44901743/42e91639-05cf-40ed-85dc-eaac080c2dc3)
-
 
 ***
 
