@@ -15,10 +15,14 @@ It is a central repository of business **data stored in a structured format** to
 * It is designed for business analysts or less tech-savvy users
 * Use cases: batch reports, BI dashboards, and visualizations
 
-### Downside
-* It cannot handle raw or unstructured data
-* It is expensive to maintain a warehouse with an ever-growing amount of data. 
-* it is not the best solution for complex data processing ex MLs
+| **Advantages**                          	| **Disadvantages**                                                                                          	|
+|-----------------------------------------	|------------------------------------------------------------------------------------------------------------	|
+| Faster and more efficient data analysis 	| Costly setup and maintenance: <br>It is expensive to maintain a warehouse with an ever-growing amount of data. 	|
+| Better decision-making                  	| Limited flexibility: It cannot handle raw or unstructured data                                             	|
+| Improved data quality                   	| Data silos                                                                                                 	|
+| Increased data accessibility            	| Data latency                                                                                               	|
+| Cost savings                            	| Data security                                                                                              	|
+|                                         	| It is not the best solution for complex data processing ex MLs                                             	|                                           	|
 
 ### Example
 [Google Big Query](https://cloud.google.com/bigquery), [Amazon Redshift](https://aws.amazon.com/redshift/), [Azure SQL Data warehouse](https://azure.microsoft.com/en-gb/services/synapse-analytics/?ef_id=CjwKCAiAzrWOBhBjEiwAq85QZxvBXYskUZOcvJk7hdCbCaZKbmvSyQEEytHGgJNYpt-LTwKDonxm9RoCtFYQAvD_BwE%3AG%3As&OCID=AID2200261_SEM_CjwKCAiAzrWOBhBjEiwAq85QZxvBXYskUZOcvJk7hdCbCaZKbmvSyQEEytHGgJNYpt-LTwKDonxm9RoCtFYQAvD_BwE%3AG%3As&gclid=CjwKCAiAzrWOBhBjEiwAq85QZxvBXYskUZOcvJk7hdCbCaZKbmvSyQEEytHGgJNYpt-LTwKDonxm9RoCtFYQAvD_BwE), and [Snowflake](https://www.snowflake.com/).
@@ -31,10 +35,13 @@ It has a **separate storage and processing layer** compared to a legacy data war
 * It can store structured, semi-structured, and raw data. 
 * It is suitable for a data scientist who can process the raw data
 
-### Downside
-* it has poor data quality
-* its query performance isn’t efficient + requires additional tools to run SQL queries
-* If a data lake isn’t organized well, it can lead to a data stagnation problem
+| **Advantages**                                                                     	| **Disadvantages**                                                                                            	|
+|------------------------------------------------------------------------------------	|--------------------------------------------------------------------------------------------------------------	|
+| Volume and Variety: it can keep these factors of "Big Data"                        	| Poor Data Quality                                                                                            	|
+| Speed: schema-on-read means delaying data processing until it is actually required 	| Query performance isn’t efficient + requires additional tools to run SQL queries                             	|
+| Lower cost                                                                         	| Data Stagnation if it is not organized well (When data grows too large than plan becoming complex to access) 	|
+| Accessibility                                                                      	|                                                                                                              	|
+| Advanced Processing: can use MLs                                                   	|                                                                                                              	
 
 ### Example
 A data lake stores data on an object store such as [Amazon S3](https://aws.amazon.com/s3/), [Google Cloud Storage](https://cloud.google.com/storage/), or [Azure Data Lake Storage](https://docs.microsoft.com/en-us/azure/storage/blobs/data-lake-storage-introduction). It is generally processed with tools such as Spark or Athena. [Azure Data lake](https://azure.microsoft.com/en-us/solutions/data-lake/) is such an offering from Microsoft.
@@ -60,3 +67,6 @@ Data Lakehouse and Data Commons seem to be similar to each other, but looking at
 ## Reference
 * https://medium.com/big-data-processing/data-warehouse-vs-data-lake-vs-data-lakehouse-bde5676282e4
 * https://www.qubole.com/data-lakes-vs-data-warehouses-the-co-existence-argument
+* https://aspiringyouths.com/advantages-disadvantages/data-warehouses/
+* https://www.analyticssteps.com/blogs/data-lakes-definition-benefits-and-challenges
+* https://betanews.com/2019/11/22/data-stagnation-digital-transformation/
