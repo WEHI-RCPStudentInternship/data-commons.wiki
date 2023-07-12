@@ -46,7 +46,7 @@ It has a **separate storage and processing layer** compared to a legacy data war
 ### Example
 A data lake stores data on an object store such as [Amazon S3](https://aws.amazon.com/s3/), [Google Cloud Storage](https://cloud.google.com/storage/), or [Azure Data Lake Storage](https://docs.microsoft.com/en-us/azure/storage/blobs/data-lake-storage-introduction). It is generally processed with tools such as Spark or Athena. [Azure Data lake](https://azure.microsoft.com/en-us/solutions/data-lake/) is such an offering from Microsoft.
 
-## Data Warehouse vs Data Lake
+## Data Lake vs Data Warehouse
 ![image](https://github.com/WEHI-ResearchComputing/data-commons/assets/44901743/42e91639-05cf-40ed-85dc-eaac080c2dc3)
 
 ***
