@@ -76,7 +76,15 @@ expression.
 
 * Data Workflow 
     * Data workflow is the process of managing data in a structured manner. It involves collecting, organizing, and processing data so that it can be used for various purposes.
-    * RNAseq analysis in R: https://bioinformatics-core-shared-training.github.io/RNAseq-R/
+
+* RNASeq Analysis Tutorial in R (https://bioinformatics-core-shared-training.github.io/RNAseq-R/). This tutorial teaches on how to analyze RNASeq Count data in R within the following sections. 
+    * Alignment and Counting
+    * RNASeq pre-processing
+    * Differential expression for RNASeq
+    * Annotation and Visualization for RNASeq result
+    
+    
+    
 
 ***
 
