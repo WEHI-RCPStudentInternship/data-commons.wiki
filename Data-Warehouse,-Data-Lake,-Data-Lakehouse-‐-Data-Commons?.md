@@ -14,6 +14,7 @@ It is a central repository of business **data stored in a structured format** to
 * Schema is set
 * Data is formatted before loading in the warehouse, so the data cannot be too complex
 * It is designed for business analysts or less tech-savvy users
+* May be smaller datasets on average?
 * Use cases: batch reports, BI dashboards, and visualizations
 
 | **Advantages**                          	| **Disadvantages**                                                                                          	|
