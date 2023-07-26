@@ -29,8 +29,23 @@ We have to understand first that there are different format of bioinformatic fil
 
 ## Alignment format
 
+* In bioinformatics, alignment data for large numbers of aligned reads are often output as a sequence alignment and map (SAM) or binary alignment and map (BAM) file. 
+* Alignment is a common step in many bioinformatics workflows involving nucleic acid sequencing. 
+
 ### SAM
+
+* is a type of text file format that contains **the alignment information** of various sequences that are **mapped against reference sequences**. 
+* These files can also contain unmapped sequences. Since SAM files are a text file format, they **are more readable by humans**
+
 ### BAM
+
+* Most bioinformatics tools accept and expect alignment results in BAM format. 
+* From these files, with downstream bioinformatics analysis, you can compare gene expression, survey biodiversity, analyze DNA methylation, or investigate DNA-protein interaction, among many other NGS applications.
+* A BAM file (*.bam) is the compressed binary version of a SAM file that is used to represent aligned sequences up to 128 Mb.
+* BAM files contain the same information as SAM files except **they are in binary file format which is not readable by humans**.
+* BAM files **are smaller and more efficient** for software to work with than SAM files – saving time and reducing costs of computation and storage. 
+* BAM files are often accompanied by a BAM index file also known as **a BAI file** with a similar name. This file will always be much smaller than the BAM file and acts as a “table of contents” for the BAM file
+
 ### CRAM
 
 
@@ -53,6 +68,13 @@ We have to understand first that there are different format of bioinformatic fil
 ### MAP
 ### CSV
 
+## Other
+
+### TIFF File (Tag Image File Format)
+* is a computer file used to store raster graphics and image information. 
+* is a handy way to store high-quality images before editing if you want to avoid lossy file formats. 
+* Usage: High-quality photographs, High-resolution scans , Container files(https://www.adobe.com/au/creativecloud/file-types/image/raster/jpeg-file.html) within one TIFF if you wanted to email a selection of photos to a contact.
+
 ### Reference
 * https://www.formbio.com/blog/your-essential-guide-different-file-formats-bioinformatics
 * https://knowledge.illumina.com/software/general/software-general-reference_material-list/000002211
@@ -60,4 +82,6 @@ We have to understand first that there are different format of bioinformatic fil
 * https://www.ncbi.nlm.nih.gov/genbank/fastaformat/
 * https://www.futurelearn.com/info/courses/bacterial-genomes-bioinformatics/0/steps/47005
 * https://www.ncbi.nlm.nih.gov/nuccore/587109?report=fasta
+* https://zymoresearch.eu/blogs/blog/what-are-sam-and-bam-files
+* https://www.adobe.com/au/creativecloud/file-types/image/raster/tiff-file.html
 
