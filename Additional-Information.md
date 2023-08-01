@@ -35,3 +35,13 @@ Multiomics: provides an integrated perspective to power discovery across multipl
 * [10x Xenium](https://www.10xgenomics.com/platforms/xenium) - spatial proteomics
 
 There are different types of data that are expected to be stored: _imaging, single-cell transcriptomics, proteomics, and transcriptomics (non-single cell)_
+
+***
+
+# cBioPortal Notes
+1. Data is publicly available from [https://github.com/cBioPortal/datahub/](https://github.com/cBioPortal/datahub/) which is updated regularly
+2. Three of the datasets have data_mutations.txt that use [GRCh37](https://www.ncbi.nlm.nih.gov/assembly/?term=GRCH37)
+3. Behind the scenes git-lfs is used to manage the large files. [https://github.com/github/git-lfs](https://github.com/github/git-lfs)
+4. [https://github.com/cbioportal/datahub/blob/master/seedDB/README.md](https://github.com/cbioportal/datahub/blob/master/seedDB/README.md) this says that they update it regularly
+5. Does that mean we will need to do the same with WEHI?
+5. This has patient data that is de-identified with a patient id. It also has genomic mutations though...? What is the data governance on this?
