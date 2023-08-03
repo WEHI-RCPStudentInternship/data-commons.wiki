@@ -97,7 +97,7 @@ expression.
 
 ***
 
-## The Omics  🧫 🧪 
+## The Omics  🧫 🧪
 * Genomics: The study of organisms’ whole genomes.
 
 * Transcriptomics: The study of all RNA molecules in a cell.
@@ -114,3 +114,10 @@ expression.
 Sources:  <br>
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6018996/ (read this for detailed info about each omic) <br>
 https://nanostring.com/research-focus/spatial-multiomics/ (brief description of spatial multiomics)
+
+***
+## Use Cases: Raw, Processed and Summarised Data
+
+![RDM#0245 Data Commons for WEHI ](https://github.com/WEHI-ResearchComputing/data-commons/assets/104125767/c35e97d8-7019-4917-bd62-8ab540b6f44f)
+
+
