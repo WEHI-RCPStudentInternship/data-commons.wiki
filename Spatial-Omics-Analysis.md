@@ -12,18 +12,77 @@
 
 
 ## [Squidpy](https://www.nature.com/articles/s41592-021-01358-2): a scalable framework for spatial omics analysis
-* Spatial omics data are advancing the study of tissue organization and cellular communication at an unprecedented scale. 
-* Flexible tools are required to store, integrate and visualize the large diversity of spatial omics data. 
-* Squidpy, a Python framework that brings together tools from omics and image analysis to enable scalable description of spatial molecular data, such as transcriptome or multivariate proteins. 
-* Squidpy provides efficient infrastructure and numerous analysis methods that allow to efficiently store, manipulate and interactively visualize spatial omics data. Squidpy is extensible and can be interfaced with a variety of already existing libraries for the scalable analysis of spatial omics data.
+* https://squidpy.readthedocs.io/en/stable/
+* Published on 2022 so it’s pretty new
+* Spatial Quantification of Molecular Data in Python
+* Built on top of [Scanpy](https://scanpy.readthedocs.io/en/stable/) and [AnnData](https://anndata.readthedocs.io/en/latest/) and other Python libraries
+* A Python framework that brings together tools from omics and image analysis to enable scalable description of spatial molecular data
+Efficiently store, manipulate and interactively visualize spatial omics data
+Aim to bring diversity of spatial data in common data representations and provide a common set of analysis and interactive visualizations tools
+### Other Platform/Technology Mentioned
+* [Starfish](https://github.com/spacetx/starfish) - loading processed data
+* [stLearn](https://stlearn.readthedocs.io/en/latest/), Gitto - analysis tools
+### Motivation
+* Existing framework would either focus on pre-processing or just 1 aspect of spatial data analysis
+* In need of a comprehensive framework that enables community-driven scalable analyses of both spatial neighborhood graph and image, along with an interactive visualization module
+### Function
+* Data representations to manage and store spatial omics data in a technology-agnostic way: a neighborhood graph, and tissue images
+* Claim to be scalable and faster than Giotto
+* Works with subcellular-resolution spatial data like 4i
+* Provides infrastructure and analysis tools to identify spatial patterns in tissue
+* Spatial Proximity - in graph
+* Spatial pattern: co-occurrence score → investigate patterns of spatial organization in tissue
+* Spatial Variability - quantity that is measured at different spatial locations exhibits values that differ across the locations
+* Enables analysis and visualization of large images in spatial omics data
+* Segmentation of cells
+* Image-based features: summary, histogram, and texture features and more-advanced features like deep-learning/ Cell Profiler
+* Enables integrative analysis of spatial transcriptomics data
+* Allow comparison and joint analysis of spatial patterning of the tissue at the molecular level and morphological level
+
+### Related Videos
+* https://www.youtube.com/watch?v=e1lJIFNzCho: Briefly Explanation of Squidpy
+* https://youtu.be/btqPgui8gpg?t=2982: From 50:00 onwards will show how the code works in Jupyter Notebook
 
 ## [Aquila](https://academic.oup.com/nar/article/51/D1/D827/6761736): a spatial omics database and analysis platform
 * Try here https://aquila.cheunglab.org/
-* Spatial omics is a rapidly evolving approach for exploring tissue microenvironment and cellular networks by integrating spatial knowledge with transcript or protein expression information. 
-However, there is a lack of databases for users to access and analyze spatial omics data. To address this limitation, we developed Aquila, a comprehensive platform for managing and analyzing spatial omics data. Aquila contains 107 datasets from 30 diseases, including 6500+ regions of interest, and 15.7 million cells. 
-* The database covers studies from spatial transcriptome and proteome analyses, 2D and 3D experiments, and different technologies. 
-Aquila provides visualization of spatial omics data in multiple formats such as spatial cell distribution, spatial expression and co-localization of markers. Aquila also lets users perform many basic and advanced spatial analyses on any dataset. In addition, users can submit their own spatial omics data for visualization and analysis in a safe and secure environment.
-* Finally, Aquila can be installed as an individual app on a desktop and offers the RESTful API service for power users to access the database. Overall, Aquila provides a detailed insight into transcript and protein expression in tissues from a spatial perspective.
+* Published on 2022 so it’s pretty new
+* A combined spatial omics database and analysis platform that supports all types of spatial omics data
+* Developed in Python, Rust (most of the analysis is implemented in Rust)
+### Other Platform/Technology Mentioned
+* [Visium](https://www.10xgenomics.com/products/spatial-gene-expression): sequence based tools like slide-seq and DBiT-seq – not at single-cell resolution
+* Stereo-seq, Seq-scope, and sci-Space → these can solve at single-cell or subcellular resolution
+* Imaging-based: seqFISH, MERFISH, STARmap
+* [SpatialDB](http://www.spatialomics.org/SpatialDB/): the closest to the technology Aquila wants to achieve but lacks of lots data and functions
+* [Giotto](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-021-02286-2) and [Squidpy](https://www.nature.com/articles/s41592-021-01358-2) can be used to analyze data → required programming skills
+### Motivation
+* Lack of database to access and analyze spatial omics data
+* contains 107 datasets from 30 diseases with 6500+ regions and 15.7 million cells → have spatial transcriptome, proteome analyses, 2D and 3D
+Spatial omics technologies produce a rich amount of data → Needs tool for this
+### Functions
+* Visualization of many types
+* Can use own data or one on the platform
+* To upload must provide 3 files containing: Gene Expression Value, Cell/ Spot Coordination, and ROI annotation
+* Can be installed as an individual application or be called be RESTful APIs
+### Materials and Methods
+* **Data Collection and Preprocessing**: collect publicly available data on Pubmed and Google Scholar and storing data -- Different types are stored in 3 parts: expression matrix, spatial location, and ROI annotation information (Region of Interest)
+* **Co-expression analysis**: determine relationships between the expression of genes or markers → use Rust
+* **Cell Distribution Pattern Analysis**: examines whether cells are distributed randomly, evenly, or in cluster → use Rust
+* **Ripley’s cell Distribution Analysis**: analyze pattern by calculating the average number of points from difference distance intervals
+* Spatial Entropy Analysis
+* Spatial Variable Gene Analysis
+* **Constructing Neighboring Networks**: composes from spatial community, cell centrality, cell-cell interaction, spatial co-expression, and spatial autocorrelation
+* **Spatial Community Analysis**: tissue phenotyping - to identify groups of cells that are spatially distinguished
+* **Cell Centrality Analysis**: measures the importance of a cell in network
+* **Cell-Cell Interaction Analysis**: determining by bootstrapping (any test or metric that uses random sampling with replacement)
+* Spatial Co-expression Analysis
+* **Spatial Autocorrelation Analysis**: calculates the degree of random spatial distribution of cells (closely together or not)
+### Framework
+* **Frontend**:  Next.js created based on MUI, Echarts.js with WebGL supports for GPU acceleration, store data using IndexedDB
+* **Backend**: (server1) Actix framework written in Rust, (server2) FastAPI written in Python
+* See More: https://aquila.cheunglab.org/about
+
+![image](https://github.com/WEHI-ResearchComputing/data-commons/assets/44901743/697bb5a7-526a-49d6-a59d-50f5c72c49d3)
+<img width="789" alt="image" src="https://github.com/WEHI-ResearchComputing/data-commons/assets/44901743/81ee6260-7642-4b4a-ae34-55b91628f57b">
 
 ## [ST viewer](https://academic.oup.com/bioinformatics/article/35/6/1058/5078471): a tool for analysis and visualization of spatial transcriptomics datasets
 * Ref: https://github.com/jfnavarro/st_viewer
