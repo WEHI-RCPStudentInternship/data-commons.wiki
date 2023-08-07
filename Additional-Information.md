@@ -45,3 +45,9 @@ There are different types of data that are expected to be stored: _imaging, sing
 4. [https://github.com/cbioportal/datahub/blob/master/seedDB/README.md](https://github.com/cbioportal/datahub/blob/master/seedDB/README.md) this says that they update it regularly
 5. Does that mean we will need to do the same with WEHI?
 5. This has patient data that is de-identified with a patient id. It also has genomic mutations though...? What is the data governance on this?
+
+***
+
+# Other Project to look into
+https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki
+
