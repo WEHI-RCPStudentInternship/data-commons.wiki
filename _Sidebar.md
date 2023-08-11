@@ -9,3 +9,4 @@
 * [ Biometric Files ](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Bioinformatic-File)
 * [ Spatial Omics Analysis ](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Spatial-Omics-Analysis)
 ### Use Cases
+* [User Stories](https://github.com/WEHI-ResearchComputing/data-commons/wiki/User-Stories)
