@@ -9,5 +9,6 @@
 * [ Gene Expression ](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Genomics-Page)
 * [ Biometric Files ](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Bioinformatic-File)
 * [ Spatial Omics Analysis ](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Spatial-Omics-Analysis)
-### Use Cases
+### Interview
 * [User Stories](https://github.com/WEHI-ResearchComputing/data-commons/wiki/User-Stories)
+* [Interview Logs Summarization](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Interview-Logs-Summarization)
