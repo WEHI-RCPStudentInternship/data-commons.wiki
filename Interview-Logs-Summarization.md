@@ -1,4 +1,4 @@
-This page contains the summarization of the interview session on 15 August 2023 - Spatial Omics and Data Commons chat
+This page contains the summarization of the interview session on 15 August 2023 - Spatial Omics and Data Commons chat. The interview session can be accessed through [this link](https://wehieduau.sharepoint.com/:v:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Data%20Commons/2023%20Semester%202%20Client%20Interviews/Spatial%20Omics%20and%20Data%20Commons%20chat-20230815_140341-Meeting%20Recording.mp4?csf=1&web=1&e=uK598t).
 
 ***
 
@@ -40,6 +40,9 @@ This page contains the summarization of the interview session on 15 August 2023 
 - However, when using visualization, we have to use different tools for different files → This is why Aquila is interesting as they combined all types of data in the same website → However, it would be nice to do that within the same platform
 
 ### Current (To-be) System Plan
+<img width="329" alt="Screenshot 2566-08-21 at 04 18 14" src="https://github.com/WEHI-ResearchComputing/data-commons/assets/44901743/a4aa3f6a-1aa6-4338-aa79-c5e5990a942d">
+<img width="319" alt="Screenshot 2566-08-21 at 04 18 50" src="https://github.com/WEHI-ResearchComputing/data-commons/assets/44901743/38451141-e7eb-4d37-9c8b-9330e50b999a">
+
 - Provide service for other, but the systems will be in-house
 - Have data governance
 - Combine data from different dataset (includes public dataset)
