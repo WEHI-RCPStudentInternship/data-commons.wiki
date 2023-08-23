@@ -1,1 +1,1 @@
-Link to Sharepoint
+Interview session on 15 August 2023 - Spatial Omics and Data Commons chat. The interview session can be accessed through [this link](https://wehieduau.sharepoint.com/:v:/r/sites/StudentInternGroupatWEHI/Shared%20Documents/Data%20Commons/2023%20Semester%202%20Client%20Interviews/Spatial%20Omics%20and%20Data%20Commons%20chat-20230815_140341-Meeting%20Recording.mp4?csf=1&web=1&e=uK598t).
