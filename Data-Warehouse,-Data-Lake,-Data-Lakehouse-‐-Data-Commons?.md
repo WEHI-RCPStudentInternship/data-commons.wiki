@@ -73,3 +73,4 @@ Data Lakehouse and Data Commons seem to be similar to each other, but looking at
 * https://aspiringyouths.com/advantages-disadvantages/data-warehouses/
 * https://www.analyticssteps.com/blogs/data-lakes-definition-benefits-and-challenges
 * https://betanews.com/2019/11/22/data-stagnation-digital-transformation/
+* https://www.databricks.com/blog/2020/01/30/what-is-a-data-lakehouse.html
