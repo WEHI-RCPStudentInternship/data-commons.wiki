@@ -4,6 +4,7 @@ This wiki will guide you through essential information about Data Commons that y
 You can start by looking at the _**sidebar on the right,**_ as it summarizes all the important information for each topic.
 
 # Main Pages
+1. https://github.com/WEHI-ResearchComputing/student_project_template/wiki/overview
 
 
 ## ✅ Onboarding Checklist
