@@ -1,4 +1,4 @@
-### Home
+### [Home](https://github.com/WEHI-ResearchComputing/data-commons/wiki)
 * [ Introduction ](https://github.com/WEHI-ResearchComputing/data-commons/wiki)
 * [ Notes ](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Additional-Information)
 ### Data Commons
