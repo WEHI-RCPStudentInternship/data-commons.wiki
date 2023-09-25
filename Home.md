@@ -4,7 +4,8 @@ This wiki will guide you through essential information about Data Commons that y
 You can start by looking at the _**sidebar on the right,**_ as it summarizes all the important information for each topic.
 
 # Main Pages
-1. h[Overview of domain](https://aus01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2FWEHI-ResearchComputing%2Fstudent_project_template%2Fwiki%2Foverview&data=05%7C01%7Cyesheng.n%40wehi.edu.au%7Cfb5eae093dc7487bf1c708dbbd83731f%7Caa7c72e2c5cf4a40a22aa585c04ca07c%7C0%7C0%7C638312144486132274%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=j0vK%2B0zA1VuqCk6LZXY3cDhIo6qg7PlfujOK%2BRGDrFo%3D&reserved=0)
+1. [Overview of domain](https://aus01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2FWEHI-ResearchComputing%2Fstudent_project_template%2Fwiki%2Foverview&data=05%7C01%7Cyesheng.n%40wehi.edu.au%7Cfb5eae093dc7487bf1c708dbbd83731f%7Caa7c72e2c5cf4a40a22aa585c04ca07c%7C0%7C0%7C638312144486132274%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=j0vK%2B0zA1VuqCk6LZXY3cDhIo6qg7PlfujOK%2BRGDrFo%3D&reserved=0)
+2. [Onboarding checklist for WEHI Student Interns](https://aus01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2FWEHI-ResearchComputing%2Fstudent_project_template%2Fwiki%2FOnboarding-checklist-for-WEHI-Interns&data=05%7C01%7Cyesheng.n%40wehi.edu.au%7Cfb5eae093dc7487bf1c708dbbd83731f%7Caa7c72e2c5cf4a40a22aa585c04ca07c%7C0%7C0%7C638312144486132274%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=XSBn2AvwH79JLQb8DrqCEEUQmz7pi68U%2FjX3GDQhKqk%3D&reserved=0)
 
 
 ## ✅ Onboarding Checklist
