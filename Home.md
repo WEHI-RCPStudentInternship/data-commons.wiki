@@ -5,7 +5,7 @@ You can start by looking at the _**sidebar on the right,**_ as it summarizes all
 
 # :card_index_dividers: Main Pages
 1. :computer: [Overview of domain](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Overview-of-Domain)
-2. :white_check_mark: [Onboarding checklist for WEHI Student Interns](https://github.com/WEHI-ResearchComputing/data-commons.wiki.git)
+2. :white_check_mark: [Onboarding checklist for WEHI Student Interns](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Onboarding-checklist-for-WEHI-Student-Interns)
 
 
 
