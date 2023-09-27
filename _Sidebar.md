@@ -1,5 +1,5 @@
 ### [Home](https://github.com/WEHI-ResearchComputing/data-commons/wiki)
-* [ Introduction ](https://github.com/WEHI-ResearchComputing/data-commons/wiki)
+* [ Introduction ](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Introduction-to-Data-Commons)
 * [ Notes ](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Additional-Information)
 ### [Data Commons](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Data-Commons)
 * [ Definitions ](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Data-Commons)
