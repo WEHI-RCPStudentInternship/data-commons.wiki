@@ -1,5 +1,8 @@
 This page contains basic high-level information about the more biological side of things :)
 
+## What is Spatial Omics :microscope:
+
+
 ## Definitions of Gene Expressions  🧬 
 * **DNA**
     * The genetic information inside the body's cells that helps make people who they are.
