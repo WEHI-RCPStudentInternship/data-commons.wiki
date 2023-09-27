@@ -1,4 +1,3 @@
-### :white_check_mark: Onboarding checklist for WEHI Student Interns
 This checklist is designed to guide you through the onboarding process and help you get started with your internship. We've prepared this checklist and conducted interviews with our researchers to provide you with a better understanding of the upcoming system and your role within the project.
 
 1. [User Stories](https://github.com/WEHI-ResearchComputing/data-commons/wiki/User-Stories)
