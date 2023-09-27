@@ -1,11 +1,8 @@
 ### :white_check_mark: Onboarding checklist for WEHI Student Interns
-
-We have prepared and interviewed with the researchers at WEHI to get a better understanding of what the to-be system looks like.
+This checklist is designed to guide you through the onboarding process and help you get started with your internship. We've prepared this checklist and conducted interviews with our researchers to provide you with a better understanding of the upcoming system and your role within the project.
 
 1. [User Stories](https://github.com/WEHI-ResearchComputing/data-commons/wiki/User-Stories)
 * Read through the **user stories** to understand the end-user's perspective and the functionalities expected in the system. It's important to grasp the user requirements to align your work accordingly. 
-
- 
 
 2. [Interview Logs Summarization](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Interview-Logs-Summarization)
 * Review the **summarized interview logs** from discussions with researchers. These logs contain valuable insights and discussions about the project, shedding light on critical aspects that will guide your contributions.
