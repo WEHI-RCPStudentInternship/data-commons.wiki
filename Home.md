@@ -11,6 +11,7 @@ To begin your journey, familiarize yourself with the **sidebar on the right-hand
 2. :white_check_mark: [Onboarding checklist for WEHI Student Interns](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Onboarding-checklist-for-WEHI-Student-Interns)
 * For WEHI student interns, this checklist is your starting point. It outlines the steps and tasks to ensure a smooth onboarding process, setting you up for a successful internship.
 3. :pushpin: [Introduction to Data Commons](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Introduction-to-Data-Commons)
+* Understand the importance of Data Commons to WEHI and the reasons why it is needed within our community.
 
 We hope this wiki serves as a valuable resource during your journey with Data Commons. If you have any questions, or suggestions, or need assistance, reach out to your mentors or peers. Happy exploring!
 
