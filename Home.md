@@ -4,8 +4,8 @@ This wiki will guide you through essential information about Data Commons that y
 You can start by looking at the _**sidebar on the right,**_ as it summarizes all the important information for each topic.
 
 # :card_index_dividers: Main Pages
-1. [Overview of domain]()
-2. [Onboarding checklist for WEHI Student Interns]()
+1. [Overview of domain](overview_domain)
+2. [Onboarding checklist for WEHI Student Interns](onboarding_checklist)
 
 
 ## :technologist: Data Commons Induction
