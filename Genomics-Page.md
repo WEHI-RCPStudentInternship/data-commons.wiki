@@ -1,7 +1,7 @@
 This page contains basic high-level information about the more biological side of things :)
 
 ## What is Spatial Omics :microscope:
-
+Spatial omics involves analyzing biomolecular data, such as genomics or proteomics, in specific spatial locations within a biological sample to understand their spatial distribution and interactions.
 
 ## Definitions of Gene Expressions  🧬 
 * **DNA**
