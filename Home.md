@@ -5,7 +5,7 @@ Welcome to the Data Commons Wiki! This comprehensive resource is designed to pro
 ## Navigating the Wiki 
 To begin your journey, familiarize yourself with the **sidebar on the right-hand side.** It serves as a helpful navigational tool, summarizing all the important topics and categories covered in this wiki.
 
-#:clipboard: Main Pages
+# :clipboard: Main Pages
 1. :computer: [**Overview of domain**](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Overview-of-Domain)
 * Delve into a high-level understanding of Data Commons, exploring its purpose, scope, and significance in the domain it serves.
 2. :white_check_mark: [**Onboarding checklist for WEHI Student Interns**](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Onboarding-checklist-for-WEHI-Student-Interns)
