@@ -47,6 +47,11 @@ There are different types of data that are expected to be stored: _imaging, sing
 5. This has patient data that is de-identified with a patient id. It also has genomic mutations though...? What is the data governance on this?
 
 ***
+# Presentation/ Other contents
+
+[Team's content](https://drive.google.com/drive/folders/1jeQMa7T9WBf4OEha7mbEiylIL-35RPzg?usp=sharing)
+
+
 
 # Other Project to look into
 https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki
