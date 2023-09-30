@@ -6,5 +6,7 @@ This checklist is designed to guide you through the onboarding process and help 
 2. [Interview Logs Summarization](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Interview-Logs-Summarization)
 * Review the **summarized interview logs** from discussions with researchers. These logs contain valuable insights and discussions about the project, shedding light on critical aspects that will guide your contributions.
 
+3. [Presentation/ Other contents](https://drive.google.com/drive/folders/1jeQMa7T9WBf4OEha7mbEiylIL-35RPzg?usp=sharing)
+
 
 We also gathered important [notes](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Additional-Information) in here, which you could have a look as it contains broad information to help you understand this project mode.
