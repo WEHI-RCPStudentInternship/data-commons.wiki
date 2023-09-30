@@ -7,6 +7,7 @@ This checklist is designed to guide you through the onboarding process and help 
 * Review the **summarized interview logs** from discussions with researchers. These logs contain valuable insights and discussions about the project, shedding light on critical aspects that will guide your contributions.
 
 3. [Presentation/ Other contents](https://drive.google.com/drive/folders/1jeQMa7T9WBf4OEha7mbEiylIL-35RPzg?usp=sharing)
+The google drive of the project contains all information that you need to know.
 
 
 We also gathered important [notes](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Additional-Information) in here, which you could have a look as it contains broad information to help you understand this project mode.
