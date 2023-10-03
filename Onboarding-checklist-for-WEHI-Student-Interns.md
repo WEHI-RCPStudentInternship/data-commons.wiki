@@ -16,5 +16,4 @@ We also gathered important [notes](https://github.com/WEHI-ResearchComputing/dat
 
 ### Additional Reference Links
 **Building the Commons** - https://building.hcommons.org/2023/09/26/what-is-a-repository-for/
-
 **Funding awarded to develop an Australian Cardiovascular disease Data Commons** https://www.biocommons.org.au/news/acdcfunded
