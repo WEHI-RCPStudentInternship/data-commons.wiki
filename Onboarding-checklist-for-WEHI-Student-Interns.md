@@ -12,4 +12,4 @@ The google drive of the project contains all information that you need to know.
 
 We also gathered important [notes](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Additional-Information) here, which you could have a look at as it contains broad information to help you understand this project mode.
 
-```Additional Reference Links```
+**Additional Reference Links**
