@@ -18,3 +18,4 @@ We also gathered important [notes](https://github.com/WEHI-ResearchComputing/dat
 
 1. [Building the Commons](https://building.hcommons.org/2023/09/26/what-is-a-repository-for/)
 2. [Funding awarded to develop an Australian Cardiovascular disease Data Common](https://www.biocommons.org.au/news/acdcfunded)
+3. [Clinical Trial Data Unlocked for Research with New National Platform](https://ardc.edu.au/article/clinical-trial-data-unlocked-for-research-with-new-national-platform/)
