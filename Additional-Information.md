@@ -52,3 +52,12 @@ There are different types of data that are expected to be stored: _imaging, sing
 # Other Project to look into
 https://github.com/WEHI-ResearchComputing/Genomics-Metadata-Multiplexing/wiki
 
+
+## ISB-CGC
+
+ISB-CGC, one of the National Cancer Institute's Cloud Resources, uniquely hosts cancer data including somatic mutations, copy number variations, gene and, protein expressions, etc. from widely used cancer datasets including TCGA, TARGET and many more in Google BigQuery.
+
+Google BigQuery is a massively-parallel analytics engine ideal for tabular data. ISB-CGC has combined data scattered over tens of thousands of files into easily accessible BigQuery tables. This novel approach allows our users to quickly analyze data from thousands of patients in ISB-CGC curated BigQuery tables.
+
+https://isb-cgc.appspot.com/how_to_discover/
+
