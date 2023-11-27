@@ -6,6 +6,7 @@
 * [ Data Warehouse, Data Lake, Data Lakehouse ](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Data-Warehouse,-Data-Lake,-Data-Lakehouse-%E2%80%90-Data-Commons%3F)
 * [ Data Management ](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Data-Management)
 * [ Further reading, RDM#0245 ](https://wehieduau.sharepoint.com/sites/StudentInternGroupatWEHI/Shared%20Documents/Data%20Commons/RDM%230245%20Data%20Commons%20for%20WEHI%20.pdf)
+* [ Further reading, RDM#0123 ](https://wehieduau.sharepoint.com/sites/StudentInternGroupatWEHI/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FStudentInternGroupatWEHI%2FShared%20Documents%2FData%20Commons%2FRDM%230123%20Bluesky%20architecture%20for%20Integrated%20data%2Epdf&parent=%2Fsites%2FStudentInternGroupatWEHI%2FShared%20Documents%2FData%20Commons)
 ### [Spatial Omics](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Genomics-Page#spatial-omics)
 * [ Gene Expression ](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Genomics-Page)
 * [ Biometric Files ](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Bioinformatic-File)
