@@ -11,6 +11,7 @@
 * [ Gene Expression ](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Genomics-Page)
 * [ Biometric Files ](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Bioinformatic-File)
 * [ Spatial Omics Analysis ](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Genomics-Page#spatial-omics)
+* [ Further reading, Spatial Omics ](https://wehieduau.sharepoint.com/sites/resources/SitePages/Spatial-omics.aspx)
 ### [Interview](https://github.com/WEHI-ResearchComputing/data-commons/wiki/User-Stories)
 * [User Stories](https://github.com/WEHI-ResearchComputing/data-commons/wiki/User-Stories)
 * [Interview Logs Summarization](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Interview-Logs-Summarization)
