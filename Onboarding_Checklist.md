@@ -1,0 +1,2 @@
+6. [Have a look through the github repo for a RDM proof of concept](https://github.com/WEHI-ResearchComputing/rdm_proof_of_concept)
+7. [Check out the GitHub for Data Commons dataset subsampling](https://github.com/Research-Data-Workflows/data_commons_subsampling)
