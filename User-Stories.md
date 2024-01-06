@@ -59,6 +59,11 @@ Interdisciplinary Communication: As an intermediary between computer science and
 ### Frustrations
 1. Resource Management: Managing lab resources, like equipment, is a challenging aspect of Sarah's role to ensure that the lab runs efficiently.
 2. Navigating Collaborations: Building and maintaining collaborations with experts from diverse fields, such as computational biology or bioinformatics, can be challenging due to differences in language and expertise.
+
+## Before and After User Stories
+### Scenario: A researcher tries to find some datasets
+* **Before**: The researcher would have to email other users at WEHI to ask if they have data that might complement their experiment, further web searches might even be needed, overall a lot of manual work.
+* **After**: The researcher would be able to go to the data registry and search if they've got a data commons that's related to their work.
  
 ## Reference
 * https://careerfoundry.com/en/blog/ux-design/how-to-define-a-user-persona
