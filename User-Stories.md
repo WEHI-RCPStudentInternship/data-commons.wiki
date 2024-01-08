@@ -61,9 +61,13 @@ Interdisciplinary Communication: As an intermediary between computer science and
 2. Navigating Collaborations: Building and maintaining collaborations with experts from diverse fields, such as computational biology or bioinformatics, can be challenging due to differences in language and expertise.
 
 ## Before and After User Stories
-### Scenario: A researcher tries to find some datasets
+### Scenario 1: A researcher tries to find some datasets
 * **Before**: The researcher would have to email other users at WEHI to ask if they have data that might complement their experiment, further web searches might even be needed, overall a lot of manual work.
 * **After**: The researcher would be able to go to the data registry and search if they've got a data commons that's related to their work.
+
+### Scenario 2: A researcher finds raw data and would like to find out if there are summarized versions of the work
+* **Before**: The researcher would have to look through each database for any relevant work
+* **After**: The researcher would be able to go to the data registry linked to the raw data, and check if there are any summarized data in the data portals
  
 ## Reference
 * https://careerfoundry.com/en/blog/ux-design/how-to-define-a-user-persona
