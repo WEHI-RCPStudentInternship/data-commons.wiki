@@ -1,4 +1,4 @@
-## Start of by getting a broader understanding of the project by reading the following RDMs
+* **Start of by getting a broader understanding of the project by reading the following RDMs**
 1. [Read RDM#0123](https://wehieduau.sharepoint.com/:b:/s/StudentInternGroupatWEHI/ERg3qQvVk21Fuq4tOBD2lE0BHngq5Ipxz-EramvJmcy17Q?e=leQYKo)
 2. [Read RDM#0245](https://wehieduau.sharepoint.com/:b:/s/StudentInternGroupatWEHI/EWwD3Q_yY_ZHr8ICFzTC-dQB_ThdRbLcysvRQajZMnzXQQ?e=VtpwzD)
 ## Get more in depth, with the help of diagrams and presentations from past intakes' work
