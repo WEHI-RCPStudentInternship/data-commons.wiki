@@ -8,7 +8,7 @@ This page will display the outcomes of user stories, enhancing our comprehension
 As a bioinformatician user, I have to email my collaborator after finding an interesting dataset that is visualised in a data portal. I might wait a few days to a few weeks if that person is away to get the raw data.
 
 ### After
-As a bioinformatician user, I can easily find a link from the data portal of the dataset I am interested in to the dataset registry record for that dataset. The dataset record in the data registry points to where the raw data can be found. I can also easily copy a snippet of code in R or Python to paste into new code if I have access to the dataset.
+As a bioinformatician user, I can easily find a link from the data portal of the dataset I am interested in to the dataset registry record for that dataset. The dataset record in the data registry points to where the raw data can be found. I can also easily copy a snippet of code in R or Python that allows me to access the data quickly if I have access to the dataset.
 
 
 # Obsolete user stories
