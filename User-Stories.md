@@ -2,7 +2,7 @@ This page will display the outcomes of user stories, enhancing our comprehension
 
 # User stories
 
-## No.1 finding raw data from summarised data
+## #1 - Finding raw data from summarised data
 
 ### Before 
 As a bioinformatician user, I have to email my collaborator after finding an interesting dataset that is visualised in a data portal. I might wait a few days to a few weeks if that person is away to get the raw data.
