@@ -58,11 +58,14 @@ This page will display the outcomes of user stories, enhancing our comprehension
 
 ### Before
 - As a member of this collaboration without a data commons, I will let me collaborators know via email that I have a public dataset added into a data portal. 
-- It might take me a few minutes to email everyone in the collaboration as I would have to find the email list of collaborators and I might accidentally miss one of my colleagues when sending the email. It might take a few days to load it into a data portal as I have to run one myself or I have to get permission to load it into a public data portal.
+- It might take me a few minutes to email everyone in the collaboration as I would have to find the email list of collaborators and I might accidentally miss one of my colleagues when sending the email. 
+- It might take a few days to load it into a data portal as I have to run one myself or I have to get permission to load it into a public data portal.
 
 ### After
 
-As a member of this collaboration with a data commons, I can easily create a dataset record in the data registry that lets people know about the public dataset, where the raw data is located on a public registry and provides a direct link to the dataset on the data portal. I can follow the instructions on the dataset registry on how to upload the public dataset into the appropriate data portal , and I can use the tools created in Data Commons to help me transform and load this data in the right format into the appropriate data portal. It might only take me a few hours to load it into the data portal.
+- As a member of this collaboration with a data commons, I can easily create a dataset record in the data registry that lets people know about the public dataset, where the raw data is located on a public registry and provides a direct link to the dataset on the data portal. 
+- I can follow the instructions on the dataset registry on how to upload the public dataset into the appropriate data portal , and I can use the tools created in Data Commons to help me transform and load this data in the right format into the appropriate data portal. 
+- It might only take me a few hours to load it into the data portal.
 
 # Obsolete User Stories
 
