@@ -63,7 +63,8 @@ This page will display the outcomes of user stories, enhancing our comprehension
 
 ### After
 
-- As a member of this collaboration with a data commons, I can easily create a dataset record in the data registry that lets people know about the public dataset, where the raw data is located on a public registry and provides a direct link to the dataset on the data portal. 
+- As a member of this collaboration with a data commons, I can easily create a dataset record in the data registry that lets people know about the public dataset, where the raw data is located on a public registry and provides a direct link to the dataset on the data portal.
+- I can do this in a few minutes either using command line tools or a web interface. 
 - I can follow the instructions on the dataset registry on how to upload the public dataset into the appropriate data portal , and I can use the tools created in Data Commons to help me transform and load this data in the right format into the appropriate data portal. 
 - It might only take me a few hours to load it into the data portal.
 
