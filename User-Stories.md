@@ -68,6 +68,27 @@ This page will display the outcomes of user stories, enhancing our comprehension
 - I can follow the instructions on the dataset registry on how to upload the public dataset into the appropriate data portal , and I can use the tools created in Data Commons to help me transform and load this data in the right format into the appropriate data portal. 
 - It might only take me a few hours to load it into the data portal.
 
+
+## #6 - Moving from one data portal to another to view the same samples/patients for different dataset types
+
+### Before 
+- As a member of this collaboration without a data commons, I have to email my collaborators after finding an interesting dataset that is visualised in a data portal and ask them if there is another dataset type visualised in another data portal that has the same samples/patients.
+- I might wait a few days to a few weeks if a key person is away to get an answer. 
+- Sometimes the answer may be that I will have to download the raw or processed data myself and look at it individually. 
+- This could take days to do.
+
+### After
+- As a member of this collaboration with a data commons, I can easily find a link from the data portal of the dataset I am interested in to the dataset registry record for that dataset. 
+- I can then see all the other datasets that share the same patients/samples.
+- The dataset record in the dataset registry shows me all the other datasets that share the same patients/samples.
+- I can choose the dataset record for the type of data that I am interested in.
+- The dataset record in the dataset registry points to where the summarised / visualised data can be found in one or more data portals, if they exist. 
+- I can choose one of these links and can then access the summarised / visualised data on the data portal within minutes. 
+- I can even download the summarised data that makes up the visualisation on the data portal.
+- I can do this all within a matter of minutes.
+
+
+
 # Obsolete User Stories
 
 The user stories previously on this website are now [obsolete](Obsolete-user-stories)
