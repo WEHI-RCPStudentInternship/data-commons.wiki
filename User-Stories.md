@@ -20,3 +20,9 @@ As a user, I have to email my collaborator after finding an interesting dataset 
 
 As a user, I can easily find a link from the raw data folder of the dataset I am interested in to the dataset registry record for that dataset. The dataset record in the data registry points to where the summarised / visualised data can be found in one or more data portals, if they exist. I can choose one of these links and can then access the summarised / visualised data on the data portal within minutes.
 
+
+
+
+# Obsolete User Stories
+
+The user stories previously on this website are now [obsolete](Obsolete-user-stories)
