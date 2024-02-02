@@ -1,6 +1,6 @@
 This page will display the outcomes of user stories, enhancing our comprehension of how individual users will interact during various stages of data processing.
 
-# Use stories
+# User stories
 
 ## 1 finding raw data from summarised data
 
