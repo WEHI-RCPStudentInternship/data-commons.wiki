@@ -1,6 +1,14 @@
 This page will display the outcomes of user stories, enhancing our comprehension of how individual users will interact during various stages of data processing.
 
+# Use stories
 
+## 1 finding raw data from summarised data
+
+### Before 
+As a bioinformatician user, I have to email my collaborator after finding an interesting dataset that is visualised in a data portal. I might wait a few days to a few weeks if that person is away to get the raw data.
+
+### After
+As a bioinformatician user, I can easily find a link from the data portal of the dataset I am interested in to the dataset registry record for that dataset. The dataset record in the data registry points to where the raw data can be found.
 
 
 # Archive user stories
