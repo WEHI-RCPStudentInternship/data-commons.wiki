@@ -8,7 +8,7 @@ This page will display the outcomes of user stories, enhancing our comprehension
 As a new member of this collaboration without a data commons, I have to email one or more of my collaborators to ask for a list of all datasets that is part of the collaboration. I might wait a few days to a few weeks if people are away to get a response. I may have to remove duplicates or receive contradicting information that I have to clarify.
 
 ### After
-As a new member of this collaboration with a data commons, I can easily see a list of all datasets that is part of the collaboration through the data registry. I can search on specific topics and I can easily see which datasets I have full or partial access to. I can do this in a matter of minutes.
+As a new member of this collaboration with a data commons, I can easily see a list of all datasets that is part of the collaboration through the dataset registry. I can search on specific topics and I can easily see which datasets I have full or partial access to. I can do this in a matter of minutes.
 
 ## #2 - Finding raw data from summarised data in a Data Portal like cBioPortal
 
@@ -16,7 +16,7 @@ As a new member of this collaboration with a data commons, I can easily see a li
 As a member of this collaboration without a data commons, I have to email my collaborator after finding an interesting dataset that is visualised in a data portal. I might wait a few days to a few weeks if that person is away to get the raw data.
 
 ### After
-As a member of this collaboration with a data commons, I can easily find a link from the data portal of the dataset I am interested in to the dataset registry record for that dataset. The dataset record in the data registry points to where the raw data can be found. I can also easily copy a snippet of code in R or Python that allows me to access the data quickly if I have access to the dataset. I can do this all within a matter of minutes.
+As a member of this collaboration with a data commons, I can easily find a link from the data portal of the dataset I am interested in to the dataset registry record for that dataset. The dataset record in the dataset registry points to where the raw data can be found. I can also easily copy a snippet of code in R or Python that allows me to access the data quickly if I have access to the dataset. I can do this all within a matter of minutes.
 
 
 ## #3 - Finding summarised data from raw data on storage like VAST
@@ -26,7 +26,7 @@ As a member of this collaboration without a data commons, I have to email my col
 
 ### After
 
-As a member of this collaboration with a data commons, I can easily find a link from the raw data folder of the dataset I am interested in to the dataset registry record for that dataset. The dataset record in the data registry points to where the summarised / visualised data can be found in one or more data portals, if they exist. I can choose one of these links and can then access the summarised / visualised data on the data portal within minutes. I can even download the summarised data that makes up the visualisation on the data portal.
+As a member of this collaboration with a data commons, I can easily find a link from the raw data folder of the dataset I am interested in to the dataset registry record for that dataset. The dataset record in the dataset registry points to where the summarised / visualised data can be found in one or more data portals, if they exist. I can choose one of these links and can then access the summarised / visualised data on the data portal within minutes. I can even download the summarised data that makes up the visualisation on the data portal.
 
 ## #4 - Adding a private dataset into the Data Commons
 
@@ -35,7 +35,7 @@ As a member of this collaboration without a data commons, I will let me collabor
 
 ### After
 
-As a member of this collaboration with a data commons, I can easily create a dataset record in the data registry that lets people know about the dataset, where it is located, who can access it, along with other valuable metadata. I can use command line to load it into the data registry, or I can use a web-based application.
+As a member of this collaboration with a data commons, I can easily create a dataset record in the data registry that lets people know about the dataset, where it is located, who can access it, along with other valuable metadata. I can use command line to load it into the dataset registry, or I can use a web-based application.
 
 
 # Obsolete User Stories
