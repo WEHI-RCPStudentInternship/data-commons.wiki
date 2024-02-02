@@ -11,6 +11,15 @@ As a bioinformatician user, I have to email my collaborator after finding an int
 As a bioinformatician user, I can easily find a link from the data portal of the dataset I am interested in to the dataset registry record for that dataset. The dataset record in the data registry points to where the raw data can be found. I can also easily copy a snippet of code in R or Python that allows me to access the data quickly if I have access to the dataset.
 
 
+## #2 - Finding summarised data from raw data
+
+### Before
+As a non technical user, I have to email my collaborator after finding an interesting dataset that I found the raw data for. I might wait a few days to a few weeks if that person is away to get the summarised or visualised data.
+
+### After
+
+
+
 # Obsolete user stories
 
 
