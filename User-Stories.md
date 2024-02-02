@@ -2,7 +2,7 @@ This page will display the outcomes of user stories, enhancing our comprehension
 
 # User stories
 
-## #1 - Searching for datasets as part of a collaboration 
+## #1 - Searching for datasets that are part of the collaboration 
 
 ### Before 
 As a new member of this collaboration without a data commons, I have to email one or more of my collaborators to ask for a list of all datasets that is part of the collaboration. I might wait a few days to a few weeks if people are away to get a response. I may have to remove duplicates or receive contradicting information that I have to clarify.
