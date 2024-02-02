@@ -35,7 +35,7 @@ As a member of this collaboration without a data commons, I will let me collabor
 
 ### After
 
-As a member of this collaboration with a data commons, I can easily create a dataset record in the data registry that lets people know about the dataset, where it is located, who can access it, along with other valuable metadata. I can use command line to load it into the Data Commons, or I can use a web-based application.
+As a member of this collaboration with a data commons, I can easily create a dataset record in the data registry that lets people know about the dataset, where it is located, who can access it, along with other valuable metadata. I can use command line to load it into the data registry, or I can use a web-based application.
 
 
 # Obsolete User Stories
