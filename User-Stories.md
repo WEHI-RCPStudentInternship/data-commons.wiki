@@ -22,32 +22,43 @@ This page will display the outcomes of user stories, enhancing our comprehension
 ### After
 - As a member of this collaboration with a data commons, I can easily find a link from the data portal of the dataset I am interested in to the dataset registry record for that dataset. 
 - The dataset record in the dataset registry points to where the raw data can be found. 
-- I can also easily copy a snippet of code in R or Python that allows me to access the data quickly if I have access to the dataset. I can do this all within a matter of minutes.
+- I can also easily copy a snippet of code in R or Python that allows me to access the data quickly if I have access to the dataset. 
+- I can do this all within a matter of minutes.
 
 
 ## #3 - Finding summarised data from raw data on storage like VAST
 
 ### Before
-As a member of this collaboration without a data commons, I have to email my collaborator after finding an interesting dataset that I found the raw data for. I might wait a few days to a few weeks if that person is away to get the summarised or visualised data.
+- As a member of this collaboration without a data commons, I have to email my collaborator after finding an interesting dataset that I found the raw data for. 
+- I might wait a few days to a few weeks if that person is away to get the summarised or visualised data.
 
 ### After
 
-As a member of this collaboration with a data commons, I can easily find a link from the raw data folder of the dataset I am interested in to the dataset registry record for that dataset. The dataset record in the dataset registry points to where the summarised / visualised data can be found in one or more data portals, if they exist. I can choose one of these links and can then access the summarised / visualised data on the data portal within minutes. I can even download the summarised data that makes up the visualisation on the data portal.
+- As a member of this collaboration with a data commons, I can easily find a link from the raw data folder of the dataset I am interested in to the dataset registry record for that dataset. 
+- The dataset record in the dataset registry points to where the summarised / visualised data can be found in one or more data portals, if they exist. 
+- I can choose one of these links and can then access the summarised / visualised data on the data portal within minutes. 
+- I can even download the summarised data that makes up the visualisation on the data portal.
 
 ## #4 - Adding a private dataset into the Data Commons
 
 ### Before
-As a member of this collaboration without a data commons, I will let me collaborators know via email that I have a private dataset ready for analysis / sharing. It might take me a few minutes to email everyone in the collaboration as I would have to find the email list of collaborators and I might accidentally miss one of my colleagues when sending the email. It might take a few days to load it into a data portal as I have to run one myself and then load it into the data portal.
+- As a member of this collaboration without a data commons, I will let me collaborators know via email that I have a private dataset ready for analysis / sharing. 
+- It might take me a few minutes to email everyone in the collaboration as I would have to find the email list of collaborators and I might accidentally miss one of my colleagues when sending the email.
+- It might take a few days to load it into a data portal as I have to install it myself and then load it into the data portal.
 
 ### After
 
-As a member of this collaboration with a data commons, I can easily create a dataset record in the data registry that lets people know about the private dataset, where it is located, who can access it, along with other valuable metadata. I can use command line to load it into the dataset registry, or I can use a web-based application. I can follow the instructions on the dataset registry on how to upload the private dataset into the appropriate data portal, and I can use the tools created in Data Commons to help me transform and load this data in the right format into the appropriate data portal. It might only take me a few hours to load it into the data portal.
+- As a member of this collaboration with a data commons, I can easily create a dataset record in the data registry that lets people know about the private dataset, where it is located, who can access it, along with other valuable metadata. 
+- I can use command line to load it into the dataset registry, or I can use a web-based application. 
+- I can follow the instructions on the dataset registry on how to upload the private dataset into the appropriate data portal, and I can use the tools created in Data Commons to help me transform and load this data in the right format into the appropriate data portal. 
+- It might only take me a few hours to load it into the data portal.
 
 
 ## #5 - Adding a public dataset into a data portal
 
 ### Before
-As a member of this collaboration without a data commons, I will let me collaborators know via email that I have a public dataset added into a data portal. It might take me a few minutes to email everyone in the collaboration as I would have to find the email list of collaborators and I might accidentally miss one of my colleagues when sending the email. It might take a few days to load it into a data portal as I have to run one myself or I have to get permission to load it into a public data portal.
+- As a member of this collaboration without a data commons, I will let me collaborators know via email that I have a public dataset added into a data portal. 
+- It might take me a few minutes to email everyone in the collaboration as I would have to find the email list of collaborators and I might accidentally miss one of my colleagues when sending the email. It might take a few days to load it into a data portal as I have to run one myself or I have to get permission to load it into a public data portal.
 
 ### After
 
