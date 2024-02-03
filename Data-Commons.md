@@ -42,6 +42,19 @@ The table highlights that the majority of them have achieved the framework struc
 2. Aim to create an on-demand data commons infrastructure
 3. Aim to create and configure extensively to suit each community's needs
 
+## Current Architectural Design of WEHI Data Commons Framework
+
+- Treat a Data Commons as an exclusive yacht club for datasets. The dress code is higher than for a common institute-wide dataset registry.
+- There may be multiple Data Commons in an institute, or across institutes. 
+- It should be easy to create the core parts of a new Data Commons using a standard framework
+
+![Screen Shot 2024-02-04 at 9 14 45 am](https://github.com/WEHI-ResearchComputing/data-commons/assets/420050/0a163854-4551-4430-be83-ca84a9b2a2eb)
+
+
+![Screen Shot 2024-02-04 at 9 14 51 am](https://github.com/WEHI-ResearchComputing/data-commons/assets/420050/4092ac0f-2c28-4d32-b188-27c47d7d4766)
+
+
+
 ## Conclusion
 This page provides a concise overview of what Data Commons entails, including how WEHI aims to shape its data commons infrastructure.
 
