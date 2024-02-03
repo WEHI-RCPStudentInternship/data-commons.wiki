@@ -86,6 +86,6 @@ This page provides a concise overview of what Data Commons entails, including ho
 
 
 ## Reference
-* [1]: [WEHI slides RDM#0245 Data Common for WEHI](https://wehieduau.sharepoint.com/sites/StudentInternGroupatWEHI/Shared%20Documents/Data%20Commons/RDM%230245%20Data%20Commons%20for%20WEHI%20.pdf)
-* [2]: https://medium.com/@damoncivin/datacommons-a-knowledge-graph-for-everyone-290c5f0d0b9b
-* [3]: https://www.nature.com/articles/s41597-023-02029-x
+* [1] [WEHI slides RDM#0245 Data Common for WEHI](https://wehieduau.sharepoint.com/sites/StudentInternGroupatWEHI/Shared%20Documents/Data%20Commons/RDM%230245%20Data%20Commons%20for%20WEHI%20.pdf)
+* [2] https://medium.com/@damoncivin/datacommons-a-knowledge-graph-for-everyone-290c5f0d0b9b
+* [3] https://www.nature.com/articles/s41597-023-02029-x
