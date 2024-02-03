@@ -87,10 +87,10 @@ This page will display the outcomes of user stories, enhancing our comprehension
 
 ### After
 - As a member of this collaboration with a data commons, I can easily find a link from the data portal of the dataset I am interested in to the dataset registry record for that dataset. 
-- I can then see all the other datasets that share the same patients/samples.
-- The dataset record in the dataset registry shows me all the other datasets that share the same patients/samples.
-- I can choose the dataset record for the type of data that I am interested in.
-- The dataset record in the dataset registry points to where the summarised / visualised data can be found in one or more data portals, if they exist. 
+- I can then see all the other datasets that are grouped together as they share the same patients/samples.
+- The dataset record in the dataset registry shows me all the other datasets that are grouped together.
+- I can choose the related dataset record for the type of data that I am interested in.
+- The dataset record I chose in the dataset registry points to where the summarised / visualised data can be found in one or more data portals, if they exist. 
 - I can choose one of these links and can then access the summarised / visualised data on the data portal within minutes. 
 - I can even download the summarised data that makes up the visualisation on the data portal.
 - I can do this all within a matter of minutes.
