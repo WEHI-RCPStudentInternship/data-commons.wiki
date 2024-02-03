@@ -68,8 +68,16 @@ This page will display the outcomes of user stories, enhancing our comprehension
 - I can follow the instructions on the dataset registry on how to upload the public dataset into the appropriate data portal , and I can use the tools created in Data Commons to help me transform and load this data in the right format into the appropriate data portal. 
 - It might only take me a few hours to load it into the data portal.
 
+## #6 - Grouping datasets together within the Data Commons
 
-## #6 - Moving from one data portal to another to view the same samples/patients for different dataset types
+### Before
+
+
+### After
+- As a member of this collaboration with a data commons, I can group datasets together who have the same samples / patients so that I can easily see all the datasets for a single group of patients/samples, like from a clinical trial.
+
+
+## #7 - Moving from one data portal to another to view the same samples/patients for different dataset types
 
 ### Before 
 - As a member of this collaboration without a data commons, I have to email my collaborators after finding an interesting dataset that is visualised in a data portal and ask them if there is another dataset type visualised in another data portal that has the same samples/patients.
