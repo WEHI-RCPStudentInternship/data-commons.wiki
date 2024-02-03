@@ -42,6 +42,11 @@ The table highlights that the majority of them have achieved the framework struc
 2. Aim to create an on-demand data commons infrastructure
 3. Aim to create and configure extensively to suit each community's needs
 
+
+## User Stories for a Data Commons Framework
+
+You can see [the User Stories here](User-Stories).
+
 ## Current Architectural Design of WEHI Data Commons Framework
 
 - Treat a Data Commons as an exclusive yacht club for datasets. The dress code is higher than for a common institute-wide dataset registry.
