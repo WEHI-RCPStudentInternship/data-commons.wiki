@@ -13,7 +13,6 @@ Example:
 
 
 * Expression file: Each column is a gene, and the header is the gene name.
-
 The top three lines of this file are header lines. The third line contains the total number of rows in all the three files in this folder (genes.tsv, barcodes.tsv, matrix.mtx).
 The next lines (line number 4 onwards) have three columns:
  - The first column refers to the "gene id" index.
