@@ -13,14 +13,14 @@ Example:
 
 
 * Expression file: Each column is a gene, and the header is the gene name.
-The top three lines of this file are header lines. The third line contains the total number of rows in all the three files in this folder (genes.tsv, barcodes.tsv, matrix.mtx).
-The next lines (line number 4 onwards) have three columns:
-* * The first column refers to the "gene id" index.
-* * The second column refers to "cell id" index.
-* * The third column represents the total UMI count per cell and gene combination.
-
 Example:
 <img width="641" alt="image" src="https://github.com/WEHI-ResearchComputing/data-commons/assets/119104583/1716b700-cfe4-4348-b11f-529e33f493ce">
+
+The top three lines of this file are header lines. The third line contains the total number of rows in all the three files in this folder (genes.tsv, barcodes.tsv, matrix.mtx).
+The next lines (line number 4 onwards) have three columns:
+- The first column refers to the "gene id" index.
+- The second column refers to "cell id" index.
+- The third column represents the total UMI count per cell and gene combination.
 
 [ Relevant page for understanding the data in this file ](https://kb.10xgenomics.com/hc/en-us/articles/115000794686-How-is-the-MEX-format-used-for-the-gene-barcode-matrices)
 
