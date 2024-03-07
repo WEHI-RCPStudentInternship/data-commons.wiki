@@ -12,6 +12,6 @@ Example:
 * Expression file: Each column is a gene, and the header is the gene name.
 Example:
 <img width="641" alt="image" src="https://github.com/WEHI-ResearchComputing/data-commons/assets/119104583/1716b700-cfe4-4348-b11f-529e33f493ce">
-
+Relevant page for understanding the data in this file: (https://kb.10xgenomics.com/hc/en-us/articles/115000794686-How-is-the-MEX-format-used-for-the-gene-barcode-matrices)
 
 All example images are from an Aquila dataset 
