@@ -3,11 +3,11 @@
 
 # [Aquila](https://aquila.cheunglab.org/) dataset format
 Aquila only collects publicly available data. For it to handle different types of spatial omics data, 3 files are required:
-* **Region of interest (ROI)** file: Each line annotates the ROI that the cell belongs to. 
+* **Region of interest (ROI)** file: a `.csv` file. Each line specifies the ROI that the cell belongs to. 
 Example:
 <img width="641" alt="image" src="https://github.com/WEHI-ResearchComputing/data-commons/assets/119104583/049048be-90e0-45b0-84c5-905a6cba3ced">
 
-* **Cell info file**: a `.csv` file. The  2 columns are the X and Y coordinates of the cells, can add an extra column to specify cell type.
+* **Cell info (spatial location)** file: a `.csv` file. The 2 columns are the X and Y coordinates of the cells, can add an extra column to specify cell type.
 Example:
 <img width="641" alt="image" src="https://github.com/WEHI-ResearchComputing/data-commons/assets/119104583/ca7ad13a-e049-4fd6-ba66-1fe7b447a32f">
 
