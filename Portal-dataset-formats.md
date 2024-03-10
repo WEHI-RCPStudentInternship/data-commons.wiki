@@ -2,8 +2,8 @@
 * Check this documentation for various types: [ Documentation ](https://docs.cbioportal.org/file-formats/#introduction)
 
 # [Aquila](https://aquila.cheunglab.org/) dataset format
-Required 3 files:
-* Region of interest file: Each line annotates the ROI that the cell belongs to. 
+Aquila only collects publicly available data. For it to handle different types of spatial omics data, 3 files are required:
+* **Region of interest (ROI)** file: Each line annotates the ROI that the cell belongs to. 
 Example:
 <img width="641" alt="image" src="https://github.com/WEHI-ResearchComputing/data-commons/assets/119104583/049048be-90e0-45b0-84c5-905a6cba3ced">
 
