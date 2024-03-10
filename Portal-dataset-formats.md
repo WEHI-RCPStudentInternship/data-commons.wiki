@@ -12,7 +12,7 @@ Example:
 <img width="641" alt="image" src="https://github.com/WEHI-ResearchComputing/data-commons/assets/119104583/ca7ad13a-e049-4fd6-ba66-1fe7b447a32f">
 
 
-* Expression file: Each column is a gene, and the header is the gene name.
+* **Expression file**: a `.mtx` file. Each column is a gene, and the header is the gene name.
 Example:
 <img width="641" alt="image" src="https://github.com/WEHI-ResearchComputing/data-commons/assets/119104583/1716b700-cfe4-4348-b11f-529e33f493ce">
 
