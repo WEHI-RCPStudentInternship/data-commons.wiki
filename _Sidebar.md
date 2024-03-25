@@ -6,6 +6,7 @@
 * [ Definitions ](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Data-Commons)
 * [ Data Warehouse, Data Lake, Data Lakehouse ](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Data-Warehouse,-Data-Lake,-Data-Lakehouse-%E2%80%90-Data-Commons%3F)
 * [ Data Management ](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Data-Management)
+* [ File Transferring ](https://github.com/WEHI-ResearchComputing/data-commons/wiki/File-transferring)
 * [ Further reading, RDM#0245 ](https://wehieduau.sharepoint.com/sites/StudentInternGroupatWEHI/Shared%20Documents/Data%20Commons/RDM%230245%20Data%20Commons%20for%20WEHI%20.pdf)
 * [ Further reading, RDM#0123 ](https://wehieduau.sharepoint.com/:b:/s/StudentInternGroupatWEHI/ERg3qQvVk21Fuq4tOBD2lE0BHngq5Ipxz-EramvJmcy17Q?e=leQYKo)
 ### [Spatial Omics](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Genomics-Page#spatial-omics)
