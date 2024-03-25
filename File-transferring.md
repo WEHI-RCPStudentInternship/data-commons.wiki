@@ -1,1 +1,1 @@
-asdasd
+Sometimes, there are cases when another research institute (let's call HIWE) has **raw datasets** they do not have the computing resources as well as bioinformaticians to **process** those raw data into **processed** and **summarised data**.
