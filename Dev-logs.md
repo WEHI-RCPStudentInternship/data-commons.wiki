@@ -6,3 +6,4 @@
 
 17/04/2024: Both input boxes are only text boxes, no authorisation functionality has been implemented, despite the password box hiding the password via asterisks. 
 
+01/05/2024: Modified port that node server runs on due to port 3000 being busy, modified URL of fetch request in front end components (remove port number) and changed proxy_pass in nginx config from localhost:3000 to 127.0.0.1:3001
