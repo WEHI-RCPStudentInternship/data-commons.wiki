@@ -1,4 +1,4 @@
-[1. Set up project]
+[1. Set up project](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Setup-React.js-Vite---Express-Node.js-app)
 
 [2. Config for production]
 
