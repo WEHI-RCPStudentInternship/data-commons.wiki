@@ -1,0 +1,24 @@
+**Problem with npm/node:**
+1. Try to run ```npm i``` for any missing dependencies
+2. Try deleting node modules and run ```npm i```
+3. Check package.json for any missing scripts
+4. Check npm, node version is compatible
+
+**Problem with React:**
+1. Check that components have been imported.
+2. Check that required packaged, library, module have been imported.
+3. Check npm, react version
+
+**Problem with VM:**
+1. Ensure correct metadata is set up
+2. If problem with ssh key, check .ssh folder on local to see if there exist multiple copies of ssh, run ssh using
+```$ ssh -i /path/to/my/non-standard-key-name ubuntu@ip```
+3. If permission issue or key is too open, try chmod - search online for full command
+
+**Problem with Ubuntu:**
+1. Try sudo apt update and/or sudo apt upgrade
+2. Check version of module and run sudo apt-get install "module"
+3. If desired version is not available on default, check online on how to get newer version on ubuntu and then run sudo apt-get install
+
+**Problem with NGINX, HTTP:**
+
