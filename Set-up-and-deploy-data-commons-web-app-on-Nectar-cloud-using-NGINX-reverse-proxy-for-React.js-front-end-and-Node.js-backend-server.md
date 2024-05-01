@@ -1,3 +1,19 @@
+## Requirement
+Install nginx ```sudo apt install nginx```
+
+Remove apache2 if its running on the VM instance ```sudo apt-get remove apache2*```, might need to nuke apache2 landing page also ```cd /var/www/html/``` then use ```ls``` to check if there's anything there, if there is ```rm [the file name]```
+
+Make sure that the instance metadata has webserver enabled for port 80 HTTP and port 443 HTTPS
+
+## Build React + Vite
+Make sure that there is ```"scripts": "build": "vite-build"``` in package.json, if there isn't, add it.
+
+
+
+
+
+
+
 ## NGINX Config **very important
 
 Ensure that your ```/etc/nginx/sites-enabled/default``` file looks like this
