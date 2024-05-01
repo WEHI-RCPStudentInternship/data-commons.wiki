@@ -4,6 +4,7 @@ Clone the project repo from github onto virtual machine instance
 
 Install nginx ```sudo apt install nginx```
 
+Install pm2 ```sudo npm install -g pm2```
 
 Remove apache2 if its running on the VM instance ```sudo apt-get remove apache2*```, might need to nuke apache2 landing page also ```cd /var/www/html/``` then use ```ls``` to check if there's anything there, if there is ```rm [the file name]```
 
@@ -15,7 +16,6 @@ Make sure that there is ```"scripts": "build": "vite-build"``` in package.json, 
 Copy the build folder into ```/var/www/html```, using vite the build folder will named "dist"
 
 Command for copying: ```sudo cp -r ~/your-project/client/dist/ /var/www/html/```
-
 
 ## NGINX Config **very important
 
@@ -51,3 +51,8 @@ server_name _;
                 proxy_cache_bypass $http_upgrade;
         }
 ```
+
+## Deploy and test run
+
+Start server ```cd project/server/``` -> ```pm2 start index.js```
+Start nginx ```sudo nginx -t``` -> ```sudo service nginx restart```
