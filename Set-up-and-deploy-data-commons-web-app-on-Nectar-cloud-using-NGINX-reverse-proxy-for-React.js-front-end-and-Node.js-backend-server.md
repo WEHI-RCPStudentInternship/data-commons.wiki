@@ -1,5 +1,9 @@
 ## Requirement
+
+Clone the project repo from github onto virtual machine instance
+
 Install nginx ```sudo apt install nginx```
+
 
 Remove apache2 if its running on the VM instance ```sudo apt-get remove apache2*```, might need to nuke apache2 landing page also ```cd /var/www/html/``` then use ```ls``` to check if there's anything there, if there is ```rm [the file name]```
 
