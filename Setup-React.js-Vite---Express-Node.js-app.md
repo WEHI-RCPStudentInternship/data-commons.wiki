@@ -133,7 +133,7 @@ Organise files and folders in client side:
 
  
 
-**client: **
+**client:**
 ```
 |_ public 
 
