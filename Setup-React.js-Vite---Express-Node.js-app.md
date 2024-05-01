@@ -85,7 +85,7 @@ app.listen(3000, () => {console.log("Server started on port 3000")})
 
 ### API endpoints setup 
 
-In controller folder, write get request methods that pass data as json using api. Currently, there are two get methods:  
+In controller folder, write get request methods that pass data as json using api. Currently, there are 3 methods:  
 
 * GET all datasets via ```/datasets/```
 
