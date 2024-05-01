@@ -1,3 +1,5 @@
+Framework decision made: Firstly the app was set up using create-react-app (CRA) with an express backend server. This initial setup has several issues, mainly associated with CRA on the client side. The client side then moved to use Vite after futile attempts to fix issues relating to multiple copies of React being in one project and local path issues
+
 17/04/2024: Search box does not do autocomplete, render in a static manner  
 
 17/04/2024: Header default contains search box, which needs to be removed in case of log in page. 
