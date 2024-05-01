@@ -16,9 +16,9 @@
 3. If permission issue or key is too open, try chmod - search online for full command
 
 **Problem with Ubuntu:**
-1. Try sudo apt update and/or sudo apt upgrade
-2. Check version of module and run sudo apt-get install "module"
-3. If desired version is not available on default, check online on how to get newer version on ubuntu and then run sudo apt-get install
+1. Try ```sudo apt update``` and/or ```sudo apt upgrade```
+2. Check version of module and run ```sudo apt-get install "module"```
+3. If desired version is not available on default, check online on how to get newer version on ubuntu and then run ```sudo apt-get install```
 
 **Problem with NGINX, HTTP:**
 1. Error 403 forbidden: ```var/www/html/``` is empty should be checked for
