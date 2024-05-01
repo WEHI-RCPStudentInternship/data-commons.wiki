@@ -23,7 +23,7 @@
 **Problem with NGINX, HTTP, pm2:**
 To check error log or access log, ```cd /var/log/nginx``` then ```sudo nano error.log``` or ```sudo nano access.log```
 1. Error 403 forbidden: ```var/www/html/``` is empty should be checked for
-2. Error 404 not found: location and $uri issue, or build/dist folder not in ```var/www/html``` or default 404 page didn't set up to point to react index.html
+2. Error 404 not found: location and $uri issue, or build/dist folder not in ```var/www/html``` or default 404 page didn't set up to point to react index.html. Also check ```nginx/sites-enabled/default``` for ```location / { try_files $uri /index.html``` and not ```$uri $uri 404``` - because $uri $uri result in a loop and 404 needs to be redirect to /index.html for browser side routing.
 3. If port in use error, or EADDRESS, check process that is using the port by ```lsof -i :portnumber```, probably easier to use another port but can also kill process.
 4. In ```/etc/nginx/sites-enabled/default```, change proxy_pass from localhost:portnumber to 127.0.0.1/portnumber in case of 111 connection to upstream refused
 5. If encounter cross-origin issue, check for ```Access-Control-Allow-Origin``` in sites-enabled
