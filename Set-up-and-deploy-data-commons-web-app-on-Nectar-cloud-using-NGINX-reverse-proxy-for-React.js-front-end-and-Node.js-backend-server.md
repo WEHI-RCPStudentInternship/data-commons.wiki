@@ -8,10 +8,9 @@ Make sure that the instance metadata has webserver enabled for port 80 HTTP and 
 ## Build React + Vite
 Make sure that there is ```"scripts": "build": "vite-build"``` in package.json, if there isn't, add it.
 
+Copy the build folder into ```/var/www/html```, using vite the folder will named "build"
 
-
-
-
+Command for copying: ```sudo cp -r ~/your-project/client/dist/ /var/www/html/```
 
 
 ## NGINX Config **very important
