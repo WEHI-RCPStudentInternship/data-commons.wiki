@@ -55,4 +55,5 @@ server_name _;
 ## Deploy and test run
 
 Start server ```cd project/server/``` -> ```pm2 start index.js```
+
 Start nginx ```sudo nginx -t``` -> ```sudo service nginx restart```
