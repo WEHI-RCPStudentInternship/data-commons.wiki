@@ -4,4 +4,4 @@
 
 [3. Set up VM]
 
-[4. FAQ and Troubleshoot]
+[4. FAQ and Troubleshoot](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Common-issues-and-suggestion-on-trouble-shooting)
