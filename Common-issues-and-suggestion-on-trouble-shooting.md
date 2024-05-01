@@ -20,7 +20,8 @@
 2. Check version of module and run ```sudo apt-get install "module"```
 3. If desired version is not available on default, check online on how to get newer version on ubuntu and then run ```sudo apt-get install```
 
-**Problem with NGINX, HTTP:**
+**Problem with NGINX, HTTP, pm2:**
 1. Error 403 forbidden: ```var/www/html/``` is empty should be checked for
 2. Error 404 not found: location and $uri issue, or build/dist folder not in ```var/www/html``` or default 404 page didn't set up to point to react index.html
+3. If port in use error, or EADDRESS, check process that is using the port by ```lsof -i :portnumber```
 
