@@ -12,7 +12,6 @@
 **Problem with VM:**
 1. Ensure correct metadata is set up
 2. If problem with ssh key, check .ssh folder on local to see if there exist multiple copies of ssh, run ssh using
-
 ```$ ssh -i /path/to/my/non-standard-key-name ubuntu@ip```
 3. If permission issue or key is too open, try chmod - search online for full command
 
