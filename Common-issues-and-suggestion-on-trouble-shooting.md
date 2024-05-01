@@ -21,7 +21,13 @@
 3. If desired version is not available on default, check online on how to get newer version on ubuntu and then run ```sudo apt-get install```
 
 **Problem with NGINX, HTTP, pm2:**
-To check error log or access log, ```cd /var/log/nginx``` then ```sudo nano error.log``` or ```sudo nano access.log```
+
+To check nignx error log or access log, ```cd /var/log/nginx``` then ```sudo nano error.log``` or ```sudo nano access.log```
+
+To check pm2 status: ```pm2 status```, to stop: ```pm2 stop [index]```
+
+To check if the server is working independently, open another terminal run ```curl http://yo.ur.ip.add -v``` or ```curl http://yo.ur.ip.add/api/yourapi -v``` and check for desired output or status 200.
+
 1. Error 403 forbidden: ```var/www/html/``` is empty should be checked for
 2. Error 404 not found: location and $uri issue, or build/dist folder not in ```var/www/html``` or default 404 page didn't set up to point to react index.html. Also check ```nginx/sites-enabled/default``` for ```location / { try_files $uri /index.html``` and not ```$uri $uri 404``` - because $uri $uri result in a loop and 404 needs to be redirect to /index.html for browser side routing.
 3. Error 502: ensure that pm2/ node is running, ```cd server``` -> ```pm2 start index.js```
