@@ -81,32 +81,18 @@ app.get("/", (req, res) => {
 
 app.listen(3000, () => {console.log("Server started on port 3000")})
 ```
-
-## Routes setup
-
  
 
-In server/index.js, writes:  
-
- 
-
- 
-
-To use api from routes.js 
-
- 
-
-API endpoints setup 
-
- 
+### API endpoints setup 
 
 In controller folder, write get request methods that pass data as json using api. Currently, there are two get methods:  
 
-GET all datasets via “/datasets/”  
+* GET all datasets via ```/datasets/```
 
-GET specific dataset by id via “/datasets/:id” 
+* GET specific dataset by id via ```/datasets/:id```
 
- 
+* POST specific dataset via ```/datasets/```
+
 
 Import the controller file in routes.js to use the api. 
 
@@ -114,37 +100,32 @@ The project currently uses a static js file to store data objects and this shoul
 
  
 
-Client-side setup  
+## Client-side setup  
 
  
 
-To run the client render on browser: cd client -> npm run dev 
+To run the client render on browser: ```cd client``` -> ```npm run dev```
+
+
+In client folder, run ```npm create vite@latest “project-name”```
 
  
-
-In client folder, run “npm create vite@latest “project-name”” 
-
- 
-
 Select React framework and Javascript language.  
 
  
+In the same folder, run ```npm i``` to install all dependencies. 
 
-In the same folder, run “npm i” to install all dependencies. 
-
- 
 
 Boiler code from main.jsx and app.jsx were removed. 
 
-Page routing setup 
+### Page routing setup 
 
  
 
-To use page routing in React, run “npm i -D react-router-dom” in the root directory of the project. 
+To use page routing in React, run ```npm i -D react-router-dom``` in the root directory of the project. 
 
- 
 
-In App.jsx, create router using createBrowserRouter from react-router-dom and add paths with their respective page elements. Return router in app function. Every page component will need to be added here to be rendered. 
+In App.jsx, create router using ```createBrowserRouter``` from ```react-router-dom``` and add paths with their respective page elements. Return router in app function. Every page component will need to be added here to be rendered. 
 
  
 
@@ -152,8 +133,8 @@ Organise files and folders in client side:
 
  
 
-client: 
-
+**client: **
+```
 |_ public 
 
 |_ logo.svg 
@@ -187,3 +168,4 @@ client:
 |_ README.md 
 
 |_ .eslintrc.cjs 
+```
