@@ -1,31 +1,30 @@
-Framework decision made: Firstly the app was set up using create-react-app (CRA) with an express backend server. This initial setup has several issues, mainly associated with CRA on the client side. The client side then moved to use Vite after futile attempts to fix issues relating to multiple copies of React being in one project and local path issues. 
+**Framework decision made:** Firstly the app was set up using create-react-app (CRA) with an express backend server. This initial setup has several issues, mainly associated with CRA on the client side. The client side then moved to use Vite after futile attempts to fix issues relating to multiple copies of React being in one project and local path issues. 
 
  
 
-Server-side setup 
+## Server-side setup 
 
  
 
-To run the server: cd server -> npm run dev 
+To run the server: ```cd server -> npm run dev```
 
  
 
 The backend server was set up by initialising a project directory with a client folder and a server folder.  
 
-Next run “npm init” in the server folder to set up a node.js backend.  
+Next run ```npm init`` in the server folder to set up a node.js backend.  
 
 Answer the displayed prompts or press Enter to accept default values. 
 
-Install express framework dependencies by running “npm install express” 
+Install express framework dependencies by running ```npm install express```
 
  
 
 Organise files and folders in server side: 
 
  
-
-server: 
-
+**server:** 
+```
 |_ server/index.js 
 
 |_ routes.js                      
@@ -38,31 +37,52 @@ server:
 
 |_ package-lock.json 
 
-|_ .gitignore 
+|_ .gitignore
+```
 
  
 
-Add dev dependencies to package.json to allow for “npm run dev”: 
+Add dev dependencies to package.json to allow for ```npm run dev```, also ensure that nodemon is installed or run ```npm i nodemon --global```
 
- 
-
- 
-
- 
+```
+"scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "start": "node server",
+        "dev": "nodemon server"
+    }
+```
+```
+"devDependencies": {
+        "nodemon": "^3.1.0"
+    }
+```
 
 Next in server/index.js, setup express server, define routes and; specify port and listen. This project server is running on port 3000. In server/index.js, write: 
 
- 
+```
+import express from 'express';
+import cors from 'cors';
+import dotenv from 'dotenv';
+import api from "./routes.js"
+import datasets from "./data/datasets.js" <--- this is a static "database" for demo purpose, when connect to a proper db, remove this"
 
- 
+const app = express();
+app.use(cors({
+    origin: "http://localhost:5173",
+    methods: "GET,HEAD,PUT,P"
+}))
 
- 
+app.use("/api", api);
 
- 
 
- 
+app.get("/", (req, res) => {
+    res.send("Successful response")
+});
 
-Routes setup 
+app.listen(3000, () => {console.log("Server started on port 3000")})
+```
+
+## Routes setup
 
  
 
