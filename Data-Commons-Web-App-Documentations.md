@@ -1,6 +1,6 @@
 [1. Set up project](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Setup-React.js-Vite---Express-Node.js-app)
 
-[2. Config for production](Set up and deploy data commons web app on Nectar cloud using NGINX reverse proxy for React.js front end and Node.js backend server)
+[2. Config for production]
 
 [3. Set up VM]
 
