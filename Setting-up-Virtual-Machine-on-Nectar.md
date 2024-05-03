@@ -1,4 +1,4 @@
-# Initial setup for Virtual Machine instance
+## Initial setup for Virtual Machine instance
 
 ### 1. Set-up a key pair on your local machine 
 In command line or terminal : ``` ssh-keygen```
