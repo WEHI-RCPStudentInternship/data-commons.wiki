@@ -17,9 +17,9 @@ Copy the build folder into ```/var/www/html```, using vite the build folder will
 
 Command for copying: ```sudo cp -r ~/your-project/client/dist/ /var/www/html/```
 
-## NGINX Config **very important
-
-Ensure that your ```/etc/nginx/sites-enabled/default``` file looks like this
+## NGINX Config 
+> [!IMPORTANT]
+>Ensure that your ```/etc/nginx/sites-enabled/default``` file looks like this
 
 ```
 server {
@@ -57,3 +57,29 @@ server_name _;
 Start server ```cd project/server/``` -> ```pm2 start index.js```
 
 Start nginx ```sudo nginx -t``` -> ```sudo service nginx restart```
+> [!TIP]
+>To pull new commits onto VM:
+> ```
+> 1. pm2 stop [index] --usually 0 (stop server)
+> 2. cd data-common/ 
+> 3. git pull origin main  (pull new commits)
+> ```
+> --------------------------------------------------------------------
+>
+> BUILD NEW FRONT END FILE IF CHANGED
+>
+> ```
+> 4. cd client
+> 5. npm run build 
+> 6. cd ..
+> 7. sudo cp -r ~/data-common/client/dist /var/www/html/  (copy new front end to root)
+> 8. sudo service nginx restart      (restart proxy)
+> ```
+> --------------------------------------------------------------------
+>
+> RESTART SERVER IF CHANGED TO BACK END
+>
+> ```
+> 9. cd server
+> 10. pm2 start index.js
+> ``` 
