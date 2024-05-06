@@ -31,8 +31,9 @@ To check if the server is working independently, open another terminal run ```cu
 1. Error 403 forbidden: ```var/www/html/``` is empty should be checked for
 2. Error 404 not found: location and $uri issue, or build/dist folder not in ```var/www/html``` or default 404 page didn't set up to point to react index.html. Also check ```nginx/sites-enabled/default``` for ```location / { try_files $uri /index.html``` and not ```$uri $uri 404``` - because $uri $uri result in a loop and 404 needs to be redirect to /index.html for browser side routing.
 3. Error 502: ensure that pm2/ node is running, ```cd server``` -> ```pm2 start index.js```
-4. If port in use error, or EADDRESS, check process that is using the port by ```lsof -i :portnumber```, probably easier to use another port but can also kill process.
-5. In ```/etc/nginx/sites-enabled/default```, change proxy_pass from localhost:portnumber to 127.0.0.1/portnumber in case of 111 connection to upstream refused
-6. If encounter cross-origin issue, check for ```Access-Control-Allow-Origin``` in sites-enabled
-7. If encounter ```net::ERR_CONNECTION_TIMED_OUT```, check fetch URL for port number and remove them
+4. Error 400: check for missing header in fetch, check if json object is paaed correctly in body of fetch or check for data validity requirement from back end
+5. If port in use error, or EADDRESS, check process that is using the port by ```lsof -i :portnumber```, probably easier to use another port but can also kill process.
+6. In ```/etc/nginx/sites-enabled/default```, change proxy_pass from localhost:portnumber to 127.0.0.1/portnumber in case of 111 connection to upstream refused
+7. If encounter cross-origin issue, check for ```Access-Control-Allow-Origin``` in sites-enabled
+8. If encounter ```net::ERR_CONNECTION_TIMED_OUT```, check fetch URL for port number and remove them
 
