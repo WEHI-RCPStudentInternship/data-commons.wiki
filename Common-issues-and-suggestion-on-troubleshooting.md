@@ -8,6 +8,7 @@
 1. Check that components have been imported.
 2. Check that required packaged, library, module have been imported.
 3. Check npm, react version
+4. If run into too many re rendering, check useState, could rewrite using variable if possible to avoid infinite loop
 
 **Problem with VM:**
 1. Ensure correct metadata is set up
