@@ -9,6 +9,7 @@
 2. Check that required packaged, library, module have been imported.
 3. Check npm, react version
 4. If run into too many re rendering, check useState, could rewrite using variable if possible to avoid infinite loop
+5. If map is not a function, check the mapping object, as ```.map()``` is only for array, try ```[object].map()```
 
 **Problem with VM:**
 1. Ensure correct metadata is set up
