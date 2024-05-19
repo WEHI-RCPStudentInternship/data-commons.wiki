@@ -11,9 +11,6 @@
 4. If run into too many re rendering, check useState, could rewrite using variable if possible to avoid infinite loop
 5. If map is not a function, check the mapping object, as ```.map()``` is only for array, try ```[object].map()```
 
-**Known issues:**
-1. Copy code function required bypass from chrome to work - needs to change to https if needed this function to work properly
-
 **Problem with VM:**
 1. Ensure correct metadata is set up
 2. If problem with ssh key, check .ssh folder on local to see if there exist multiple copies of ssh, run ssh using
