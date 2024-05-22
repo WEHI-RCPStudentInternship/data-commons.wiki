@@ -81,5 +81,6 @@ Start nginx ```sudo nginx -t``` -> ```sudo service nginx restart```
 >
 > ```
 > 9. cd server
-> 10. pm2 start index.js
+> 10. pm2 stop [index]
+> 11. pm2 start index.js
 > ``` 
