@@ -1,4 +1,4 @@
-1. [Overview of domain](https://github.com/WEHI-ResearchComputing/data-commons/wiki/Data-Commons)
+1. [Introduction to REDMANE](https://www.canva.com/design/DAGRElfmJC4/4qVkhe7LuQR1MYBUxPBWdw/view?utm_content=DAGRElfmJC4&utm_campaign=designshare&utm_medium=link&utm_source=editor)
 
 2. [Onboarding checklist for WEHI Student Interns](Onboarding_Checklist)
 
